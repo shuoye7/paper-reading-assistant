@@ -243,7 +243,7 @@ python scripts/check_mcp.py
 
 ### 结课项目演示视频
 - GitHub 发布附件：[播放或下载结课项目演示视频](https://github.com/shuoye7/paper-reading-assistant/releases/download/v1.0-course-demo/course-project-demo.mp4)
-- 仓库内视频文件：[course-project-demo.mp4](evidence/video/course-project-demo.mp4)
+- 仓库内备份：`evidence/video/course-project-demo.mp4`（GitCode 仓库可直接下载）
 
 ## 目录说明
 
