@@ -1,0 +1,1295 @@
+{
+  "trace_id": "fcdf6e2d27e94b35aebd5ae0f2b5d3f0",
+  "timestamp": "2026-12-02T12:56:34Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "dpr",
+      "fid",
+      "rag"
+    ],
+    "mode": "",
+    "action": "compare"
+  },
+  "intent": "compare",
+  "capability": "compare",
+  "skill": "paper-compare",
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p9:c0",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 10.0019,
+      "norm_score": 1.0,
+      "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks,..."
+    },
+    {
+      "chunk_id": "dpr:p12:c2",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 8.6985,
+      "norm_score": 0.8697,
+      "snippet": "...us to leverage the HNSW-based FAISS index for efﬁcient low-latency retrieving, without reindexing the passages during model updates. Our loss function largely follows ORQA’s approach, which uses log probabilities of positive passages selected from the retriever model, and correct spans and passages..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 8.6943,
+      "norm_score": 0.8693,
+      "snippet": "ose to retrieve relevant passages iteratively using reformulated question vectors. As an alternative approach that skips passage retrieval, Seo et al. (2019) propose to encode candidate answer phrases as vectors and directly retrieve the answers to the input questions efﬁciently. Using additional..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 7.5287,
+      "norm_score": 0.7527,
+      "snippet": "QA datasets, it also suffers from two weaknesses. First, ICT pretraining is computationally intensive and it is not completely clear that regular sentences are good surrogates of questions in the objective function. Second, because the context encoder is not ﬁne-tuned using pairs of questions and..."
+    },
+    {
+      "chunk_id": "dpr:p5:c0",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 5.8314,
+      "norm_score": 0.583,
+      "snippet": "Training Retriever Top-20 Top-100 NQ TriviaQA WQ TREC SQuAD NQ TriviaQA WQ TREC SQuAD None BM25 59.1 66.9 55.0 70.9 68.8 73.7 76.7 71.1 84.1 80.0 Single DPR 78.4 79.4 73.2 79.8 63.2 85.4 85.0 81.4 89.1 77.2 BM25 + DPR 76.6 79.8 71.0 85.2 71.5 83.8 84.5 80.5 92.7 81.3 Multi DPR 79.4 78.8 75.0 89.1..."
+    },
+    {
+      "chunk_id": "dpr:p12:c1",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 5.7064,
+      "norm_score": 0.5705,
+      "snippet": "Qualitative Analysis Although DPR performs better than BM25 in general, the retrieved passages of these two retrievers actually differ qualitatively. Methods like BM25 are sensitive to highly selective keywords and phrases, but cannot capture lexical variations or semantic relationships well. In..."
+    },
+    {
+      "chunk_id": "dpr:p9:c2",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 5.5047,
+      "norm_score": 0.5504,
+      "snippet": "...2019), achieving good performance on open-domain QA and other knowledge-intensive tasks.\n8 Conclusion In this work, we demonstrated that dense retrieval can outperform and potentially replace the traditional sparse retrieval component in open-domain question answering. While a simple dual-encoder..."
+    },
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 5.0196,
+      "norm_score": 0.5019,
+      "snippet": "...Match) Accuracy. The ﬁrst block of results are copied from their cited papers. REALMWiki and REALMNews are the same model but pretrained on Wikipedia and CC-News, respectively. Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets..."
+    },
+    {
+      "chunk_id": "fid:p1:c1",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 7.1101,
+      "norm_score": 1.0,
+      "snippet": "idence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.\n1 Introduction Recently, several works have shown that factual information can be extracted from large scale language models trained on vast quantities of data..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 6.5066,
+      "norm_score": 0.9151,
+      "snippet": "Question + Passage 1encoder Question + Passage 2encoder Question + Passage Nencoder decoder Answerconcat … … … … Figure 2: Architecture of the Fusion-in-Decoder method. representations. Then, a sequence-to-sequence model generates the answer, taking as input the retrieved passages in addition to..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 5.6386,
+      "norm_score": 0.793,
+      "snippet": "e ﬁne-tune the models on each dataset independently, using Adam (Kingma and Ba, 2014) with a constant learning rate of 10−4 and a dropout rate of 10%. We train the model for 10k gradient steps, with a batch size of 64, using 64 Tesla V100 32Gb. We evaluate models every 500 steps and select the best..."
+    },
+    {
+      "chunk_id": "fid:p2:c2",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 4.6756,
+      "norm_score": 0.6576,
+      "snippet": "...multiple works show that retrieval systems entirely based on dense representation and approximate nearest neighbors were competitive with traditional approaches. Such models can be trained using weak supervision in the form of question-answer pairs (Karpukhin et al., 2020), or pretrained using a..."
+    },
+    {
+      "chunk_id": "fid:p4:c2",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 4.6489,
+      "norm_score": 0.6538,
+      "snippet": "ed book T5 model obtains 36.6% accuracy with 11B parameters, while our approach obtains 44.1% with 770M parameters plus Wikipedia with BM25 retrieval. Both methods use roughly the same amount of memory to store information, indicating that text based explicit memories are competitive for knowledge..."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 4.5765,
+      "norm_score": 0.6437,
+      "snippet": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering Gautier Izacard1,2,3 Edouard Grave1\n1 Facebook AI Research, Paris\n2 ENS, PSL University, Paris\n3 Inria, Paris\ngizacard|egrave@fb.com Abstract Generative models for open domain question answering have proven to be..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 4.5324,
+      "norm_score": 0.6375,
+      "snippet": "5 or BART (Raffel et al., 2019; Lewis et al., 2019). The model takes as input the question, as well as the support passages, and generates the answer. More precisely, each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.324,
+      "norm_score": 0.6081,
+      "snippet": "tional resources: we can reach 46.0 EM on NaturalQuestions, using 147 GPU hours, compared to 425 GPU hours when training on 100 passages.\n5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with..."
+    },
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 10.9396,
+      "norm_score": 1.0,
+      "snippet": "General-Purpose Architectures for NLP Prior work on general-purpose architectures for NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classiﬁcation tasks in the GLUE benchmarks [60, 61]..."
+    },
+    {
+      "chunk_id": "rag:p3:c1",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 8.6222,
+      "norm_score": 0.7882,
+      "snippet": "put token for each document, before marginalizing, and repeating the process with the following output token, Formally, we deﬁne: pRAG-Token(y|x) ≈\nN∏ i ∑ z∈top-k(p(·|x)) pη(z|x)pθ(yi|x,z,y1:i−1) Finally, we note that RAG can be used for sequence classiﬁcation tasks by considering the target class..."
+    },
+    {
+      "chunk_id": "rag:p3:c0",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 8.0648,
+      "norm_score": 0.7372,
+      "snippet": "...based on a context of the previous i− 1 tokens y1:i−1, the original input x and a retrieved passage z. To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce..."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 7.2308,
+      "norm_score": 0.661,
+      "snippet": "The Divine Comedy (x) q Query Encoder q(x) MIPS pθ Generator pθ (Parametric) Marginalize This 14th century work is divided into 3 sections: \"Inferno\", \"Purgatorio\" & \"Paradiso\" (y) End-to-End Backprop through q and pθ Barack Obama was born in Hawaii.(x) Fact Veriﬁcation: Fact Query supports (y)..."
+    },
+    {
+      "chunk_id": "rag:p9:c1",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 5.2642,
+      "norm_score": 0.4812,
+      "snippet": "based Architectures Our document index can be seen as a large external memory for neural networks to attend to, analogous to memory networks [64, 55]. Concurrent work [14] learns to retrieve a trained embedding for each entity in the input, rather than to retrieve raw text as in our work. Other..."
+    },
+    {
+      "chunk_id": "rag:p2:c1",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 5.1191,
+      "norm_score": 0.4679,
+      "snippet": "or index of Wikipedia, accessed with a pre-trained neural retriever. We combine these components in a probabilistic model trained end-to-end (Fig. 1). The retriever (Dense Passage Retriever [26], henceforth DPR) provides latent documents conditioned on the input, and the seq2seq model (BART [32])..."
+    },
+    {
+      "chunk_id": "rag:p2:c2",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 4.9247,
+      "norm_score": 0.4502,
+      "snippet": "ng objectives on TriviaQA [24]. Despite these being extractive tasks, we ﬁnd that unconstrained generation outperforms previous extractive approaches. For knowledge-intensive generation, we experiment with MS-MARCO [1] and Jeopardy question generation, and we ﬁnd that our models generate responses..."
+    },
+    {
+      "chunk_id": "rag:p5:c3",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 4.8924,
+      "norm_score": 0.4472,
+      "snippet": "2-way (supports/refutes) task studied in Thorne and Vlachos [57]. In both cases we report label accuracy.\n4 Results\n4.1 Open-domain Question Answering Table 1 shows results for RAG along with state-of-the-art models. On all four open-domain QA tasks, RAG sets a new state of the art (only on the..."
+    },
+    {
+      "chunk_id": "dpr:p4:c1",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 13.0367,
+      "norm_score": 1.0,
+      "snippet": "...with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each dataset and refer readers to..."
+    },
+    {
+      "chunk_id": "dpr:p4:c2",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 7.2011,
+      "norm_score": 0.5524,
+      "snippet": "...the matching is failed due to different Wikipedia versions or pre-processing. Table 1 shows the number of questions in training/dev/test sets for all the datasets and the actual questions used for training the retriever.\n5 Experiments: Passage Retrieval\nIn this section, we evaluate the retrieval..."
+    },
+    {
+      "chunk_id": "dpr:p13:c1",
+      "paper_id": "dpr",
+      "page": 13,
+      "score": 5.7927,
+      "norm_score": 0.4443,
+      "snippet": "...from the same question). The question encoder’s initial state is taken from a DPR model previously trained on the NQ dataset. The reader’s initial state is a BERT-base model. In terms of the end-to-end QA results, our joint-training scheme does not provide better results compared to the usual..."
+    },
+    {
+      "chunk_id": "dpr:p5:c0",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 5.6514,
+      "norm_score": 0.4335,
+      "snippet": "Training Retriever Top-20 Top-100 NQ TriviaQA WQ TREC SQuAD NQ TriviaQA WQ TREC SQuAD None BM25 59.1 66.9 55.0 70.9 68.8 73.7 76.7 71.1 84.1 80.0 Single DPR 78.4 79.4 73.2 79.8 63.2 85.4 85.0 81.4 89.1 77.2 BM25 + DPR 76.6 79.8 71.0 85.2 71.5 83.8 84.5 80.5 92.7 81.3 Multi DPR 79.4 78.8 75.0 89.1..."
+    },
+    {
+      "chunk_id": "dpr:p3:c2",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 5.5611,
+      "norm_score": 0.4266,
+      "snippet": "...q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning problem (Kulis, 2013). The..."
+    },
+    {
+      "chunk_id": "dpr:p11:c3",
+      "paper_id": "dpr",
+      "page": 11,
+      "score": 5.3686,
+      "norm_score": 0.4118,
+      "snippet": "...Gupta, Matt Gardner, Yoav Goldberg, Daniel Deutch, and Jonathan Berant. 2020. Break it down: A question understanding benchmark. Transactions of the Association of Computational Linguistics (TACL). Lee Xiong, Chenyan Xiong, Ye Li, Kwok-Fung Tang, Jialin Liu, Paul Bennett, Junaid Ahmed, and Arnold..."
+    },
+    {
+      "chunk_id": "dpr:p6:c2",
+      "paper_id": "dpr",
+      "page": 6,
+      "score": 5.3573,
+      "norm_score": 0.4109,
+      "snippet": "...65.0 77.3 84.4\nG.+BM25(2) 31+64 \u0013 64.5 76.4 84.0\nG.+BM25(1) 127+128 \u0013 65.8 78.0 84.9 Table 3: Comparison of different training schemes, measured as top-k retrieval accuracy on Natural Questions (development set). #N: number of negative examples, IB: in-batch training. G.+BM25(1) and G.+BM25(2)..."
+    },
+    {
+      "chunk_id": "dpr:p2:c2",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 4.8186,
+      "norm_score": 0.3696,
+      "snippet": "chieve comparable or better results on multiple QA datasets in the open-retrieval setting, compared to several, much complicated systems.\n2 Background The problem of open-domain QA studied in this paper can be described as follows. Given a factoid question, such as “Who ﬁrst voiced Meg on Family..."
+    },
+    {
+      "chunk_id": "fid:p5:c0",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 5.5289,
+      "norm_score": 1.0,
+      "snippet": "NaturalQuestions TriviaQA Training Passages w/o ﬁnetuning w/ ﬁnetuning w/o ﬁnetuning w/ ﬁnetuning 5 37.8 45.0 58.1 64.2 10 42.3 45.3 61.1 63.6 25 45.3 46.0 63.2 64.2 50 45.7 46.0 64.2 64.3 100 46.5 - 64.7 Table 2: Performance depending on the number of passages used during training. Exact Match..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 5.4716,
+      "norm_score": 0.9896,
+      "snippet": "e ﬁne-tune the models on each dataset independently, using Adam (Kingma and Ba, 2014) with a constant learning rate of 10−4 and a dropout rate of 10%. We train the model for 10k gradient steps, with a batch size of 64, using 64 Tesla V100 32Gb. We evaluate models every 500 steps and select the best..."
+    },
+    {
+      "chunk_id": "fid:p1:c1",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 4.1418,
+      "norm_score": 0.7491,
+      "snippet": "...have shown that factual information can be extracted from large scale language models trained on vast quantities of data (Radford et al., 2019; Petroni et al., 2019; Jiang et al., 2019; Talmor et al., 2019). Building on that observation and the advances in pretraining of natural language processing..."
+    },
+    {
+      "chunk_id": "fid:p4:c0",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 3.6571,
+      "norm_score": 0.6614,
+      "snippet": "...TriviaQA is used for open-domain question answering. • SQuAD v1.1 (Rajpurkar et al., 2016) is a reading comprehension dataset. Given a paragraph extracted from Wikipedia, annotators were asked to write questions, for which the answer is a span from the corresponding paragraph. Following Lee et al...."
+    },
+    {
+      "chunk_id": "fid:p3:c1",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 3.4161,
+      "norm_score": 0.6179,
+      "snippet": "...51.4 67.6 80.1 56.7 63.2 Table 1: Comparison to state-of-the-art. On TriviaQA, we report results on the open domain test set (left), and on the hidden test set (right), competitions.codalab.org/competitions/17208#results). Retrieval. For the retrieval of support passages, we consider two methods:..."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 3.064,
+      "norm_score": 0.5542,
+      "snippet": "...potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 2.8518,
+      "norm_score": 0.5158,
+      "snippet": "...question. While conceptually simple, this method sets new state-ofthe-art results on the TriviaQA and NaturalQuestions benchmarks. In particular, we show that the performance of our method signiﬁcantly improves when the number of retrieved passages increases. We believe that this is evidence that..."
+    },
+    {
+      "chunk_id": "fid:p6:c0",
+      "paper_id": "fid",
+      "page": 6,
+      "score": 2.312,
+      "norm_score": 0.4182,
+      "snippet": "...Redﬁeld, Michael Collins, Ankur Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Matthew Kelcey, Jacob Devlin, Kenton Lee, Kristina N. Toutanova, Llion Jones, Ming-Wei Chang, Andrew Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov. 2019. Natural Questions: a benchmark for question answering..."
+    },
+    {
+      "chunk_id": "rag:p4:c3",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 10.3689,
+      "norm_score": 1.0,
+      "snippet": "r k∈{5, 10} for training and set k for test time using dev data. We now discuss experimental details for each task.\n3.1 Open-domain Question Answering Open-domain question answering (QA) is an important real-world application and common testbed for knowledge-intensive tasks [20]. We treat questions..."
+    },
+    {
+      "chunk_id": "rag:p4:c2",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 8.3457,
+      "norm_score": 0.8049,
+      "snippet": "...MIPS index using FAISS [23] with a Hierarchical Navigable Small World approximation for fast retrieval [37]. During training, we retrieve the top k documents for each query. We consider k∈{5, 10} for training and set k for test time using dev data. We now discuss experimental details for each..."
+    },
+    {
+      "chunk_id": "rag:p18:c0",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 7.8808,
+      "norm_score": 0.76,
+      "snippet": "...are often available for a given question. These answer annotations are exploited by extractive models during training as typically all the answer annotations are used to ﬁnd matches within documents when preparing training data. For RAG, we also make use of multiple annotation examples for Natural..."
+    },
+    {
+      "chunk_id": "rag:p19:c0",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 7.3288,
+      "norm_score": 0.7068,
+      "snippet": "Table 7: Number of instances in the datasets used. *A hidden subset of this data is used for evaluation Task Train Development Test Natural Questions 79169 8758 3611 TriviaQA 78786 8838 11314 WebQuestions 3418 362 2033 CuratedTrec 635 134 635 Jeopardy Question Generation 97392 13714 26849\nMS-MARCO..."
+    },
+    {
+      "chunk_id": "rag:p5:c1",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 5.3155,
+      "norm_score": 0.5126,
+      "snippet": "...a challenging knowledge-intensive generation task. We use the splits from SearchQA [10], with 100K train, 14K dev, and 27K test examples. As this is a new task, we train a BART model for comparison. Following [67], we evaluate using the SQuAD-tuned Q-BLEU-1 metric [42]. Q-BLEU is a variant of BLEU..."
+    },
+    {
+      "chunk_id": "rag:p8:c1",
+      "paper_id": "rag",
+      "page": 8,
+      "score": 4.6892,
+      "norm_score": 0.4522,
+      "snippet": "...Jeopardy QGen Gold 89.6% 90.0%\nBART 70.7% 32.4% RAG-Token 77.8% 46.8% RAG-Seq. 83.5% 53.8% Table 6: Ablations on the dev set. As FEVER is a classiﬁcation task, both RAG models are equivalent. Model NQ TQA WQ CT Jeopardy-QGen MSMarco FVR-3 FVR-2 Exact Match B-1 QB-1 R-L B-1 Label Accuracy..."
+    },
+    {
+      "chunk_id": "rag:p18:c1",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 4.4371,
+      "norm_score": 0.4279,
+      "snippet": "ch are consistent with common practice in Open-domain QA. For TriviaQA, this test dataset is the public TriviaQA Web Development split. Roberts et al. [52] used the TriviaQA ofﬁcial Wikipedia test set instead. Févry et al. [14] follow this convention in order to compare with Roberts et al. [52]..."
+    },
+    {
+      "chunk_id": "rag:p19:c1",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 3.7622,
+      "norm_score": 0.3628,
+      "snippet": "...when optimizing a retrieval component in order to improve performance on downstream tasks. I Number of instances per dataset The number of training, development and test datapoints in each of our datasets is shown in Table 7. 19"
+    },
+    {
+      "chunk_id": "dpr:p8:c3",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 11.2662,
+      "norm_score": 1.0,
+      "snippet": "s to only marginal loss in exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup.\n7 Related Work Passage retrieval has been an important component for open-domain QA (Voorhees, 1999). It not only effectively reduces the search space for answer..."
+    },
+    {
+      "chunk_id": "dpr:p8:c2",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 9.8173,
+      "norm_score": 0.8714,
+      "snippet": "...where the retriever and reader are jointly trained, following Lee et al. (2019). This approach obtains a score of 39.8 EM, which suggests that our strategy of training a strong retriever and reader in isolation can leverage effectively available supervision, while outperforming a comparable joint..."
+    },
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 7.0689,
+      "norm_score": 0.6274,
+      "snippet": "...39.0 57.0 35.2 28.0 36.7 Multi DPR 41.5 56.8 42.4 49.4 24.1 BM25+DPR 38.8 57.9 41.1 50.6 35.8 Table 4: End-to-end QA (Exact Match) Accuracy. The ﬁrst block of results are copied from their cited papers. REALMWiki and REALMNews are the same model but pretrained on Wikipedia and CC-News,..."
+    },
+    {
+      "chunk_id": "dpr:p1:c1",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 5.9651,
+      "norm_score": 0.5295,
+      "snippet": "0 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1\n1 Introduction Open-domain question answering (QA) (Voorhees, 1999) is a task that answers factoid questions using a large collection of documents. While early QA..."
+    },
+    {
+      "chunk_id": "dpr:p13:c1",
+      "paper_id": "dpr",
+      "page": 13,
+      "score": 4.5463,
+      "norm_score": 0.4035,
+      "snippet": "...dataset. The reader’s initial state is a BERT-base model. In terms of the end-to-end QA results, our joint-training scheme does not provide better results compared to the usual retriever/reader training pipeline, resulting in the same 39.8 exact match score on NQ dev as in our regular reader model..."
+    },
+    {
+      "chunk_id": "dpr:p3:c2",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 4.3872,
+      "norm_score": 0.3894,
+      "snippet": "ectors. Given a question q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning..."
+    },
+    {
+      "chunk_id": "dpr:p12:c1",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 4.3493,
+      "norm_score": 0.386,
+      "snippet": "...Methods like BM25 are sensitive to highly selective keywords and phrases, but cannot capture lexical variations or semantic relationships well. In contrast, DPR excels at semantic representation, but might lack sufﬁcient capacity to represent salient phrases which appear rarely. Table 7 illustrates..."
+    },
+    {
+      "chunk_id": "dpr:p7:c2",
+      "paper_id": "dpr",
+      "page": 7,
+      "score": 4.2172,
+      "norm_score": 0.3743,
+      "snippet": "...training, we sample one positive and ˜m− 1 negative passages from the top 100 passages returned by the retrieval system (BM25 or DPR) for each question. ˜m is a hyper-parameter and we use ˜m = 24 in all the experiments. The training objective is to maximize the marginal log-likelihood of all the..."
+    },
+    {
+      "chunk_id": "fid:p4:c0",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 12.6534,
+      "norm_score": 1.0,
+      "snippet": "5 10 25 50 100 Number of passages 40 41 42 43 44 45 46 47 Exact Match NaturalQuestions 5 10 25 50 100 Number of passages 54 56 58 60 62 64 66 TriviaQA 5 10 25 50 100 Number of passages 34 36 38 40 42 44 46 48 50 SQuAD Figure 3: Performance of Fusion-in-Decoder (base) on valid sets as a function of..."
+    },
+    {
+      "chunk_id": "fid:p3:c0",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 11.5011,
+      "norm_score": 0.9089,
+      "snippet": "Model NQ TriviaQA SQuAD Open\nEM EM EM EM F1"
+    },
+    {
+      "chunk_id": "fid:p3:c1",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 8.833,
+      "norm_score": 0.6981,
+      "snippet": "Model NQ TriviaQA SQuAD Open\nEM EM EM EM F1 DrQA (Chen et al., 2017) - - - 29.8 Multi-Passage BERT (Wang et al., 2019) - - - 53.0 60.9 Path Retriever (Asai et al., 2020) 31.7 - - 56.5 63.8 Graph Retriever (Min et al., 2019b) 34.7 55.8 - - Hard EM (Min et al., 2019a) 28.8 50.9 - - ORQA (Lee et al.,..."
+    },
+    {
+      "chunk_id": "fid:p5:c0",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 8.3216,
+      "norm_score": 0.6577,
+      "snippet": "...50 45.7 46.0 64.2 64.3 100 46.5 - 64.7 Table 2: Performance depending on the number of passages used during training. Exact Match scores are reported on dev sets. number of retrieved passages. In particular, we observe that increasing the number of passages from 10 to 100 leads to 6% improvement on..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 5.6789,
+      "norm_score": 0.4488,
+      "snippet": "...64 Tesla V100 32Gb. We evaluate models every 500 steps and select the best one on the validation set based on the Exact Match score. During training on NaturalQuestions 4github.com/huggingface/transformers and SQuAD, we sample the target among the list of answers, while for TriviaQA, we use the..."
+    },
+    {
+      "chunk_id": "fid:p6:c0",
+      "paper_id": "fid",
+      "page": 6,
+      "score": 5.6403,
+      "norm_score": 0.4458,
+      "snippet": "...Jinhyuk Lee, Seongjun Yun, Hyunjae Kim, Miyoung Ko, and Jaewoo Kang. 2018. Ranking paragraphs for improving answer recall in open-domain question answering. In Proc. EMNLP. Kenton Lee, Ming-Wei Chang, and Kristina Toutanova. 2019. Latent retrieval for weakly supervised open domain question..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 2.3909,
+      "norm_score": 0.189,
+      "snippet": "...in the decoder allows to better aggregate evidence from multiple passages.\n4 Experiments\nIn this section, we report empirical evaluations of Fusion-in-Decoder for open domain QA. Datasets. We consider the following datasets, and use the same setting as Lee et al. (2019): • NaturalQuestions..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 2.3296,
+      "norm_score": 0.1841,
+      "snippet": "tional resources: we can reach 46.0 EM on NaturalQuestions, using 147 GPU hours, compared to 425 GPU hours when training on 100 passages.\n5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with..."
+    },
+    {
+      "chunk_id": "rag:p8:c2",
+      "paper_id": "rag",
+      "page": 8,
+      "score": 8.904,
+      "norm_score": 1.0,
+      "snippet": "...of Bleu-1, but the effect is less pronounced for RAG-Sequence. 10 20 30 40 50 KRetrievedDocs 39 40 41 42 43 44NQ Exact Match RAG-Tok RAG-Seq 10 20 30 40 50 KRetrievedDocs 40 50 60 70 80NQ Answer Recall @ K RAG-Tok RAG-Seq Fixed DPR\nBM25\n10 20 30 40 50 KRetrievedDocs 48 50 52 54 56Bleu-1 / Rouge-L..."
+    },
+    {
+      "chunk_id": "rag:p5:c1",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 8.6825,
+      "norm_score": 0.9751,
+      "snippet": "annot be answered using Wikipedia alone. Here, RAG can rely on parametric knowledge to generate reasonable responses.\n3.3 Jeopardy Question Generation To evaluate RAG’s generation abilities in a non-QA setting, we study open-domain question generation. Rather than use questions from standard..."
+    },
+    {
+      "chunk_id": "rag:p18:c0",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 6.602,
+      "norm_score": 0.7415,
+      "snippet": "...annotations are exploited by extractive models during training as typically all the answer annotations are used to ﬁnd matches within documents when preparing training data. For RAG, we also make use of multiple annotation examples for Natural Questions and WebQuestions by training the model with..."
+    },
+    {
+      "chunk_id": "rag:p4:c3",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 6.1437,
+      "norm_score": 0.69,
+      "snippet": "...QA paradigm [5, 7, 31, 26], where answers are extracted spans from retrieved documents, relying primarily on non-parametric knowledge. We also compare to “Closed-Book QA” approaches [52], which, like RAG, generate answers, but which do not exploit retrieval, instead relying purely on parametric..."
+    },
+    {
+      "chunk_id": "rag:p17:c0",
+      "paper_id": "rag",
+      "page": 17,
+      "score": 5.2178,
+      "norm_score": 0.586,
+      "snippet": "Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks A Implementation Details For Open-domain QA we report test numbers using 15 retrieved documents for RAG-Token models. For RAG-Sequence models, we report test results using 50 retrieved documents, and we use the Thorough..."
+    },
+    {
+      "chunk_id": "rag:p8:c1",
+      "paper_id": "rag",
+      "page": 8,
+      "score": 4.6729,
+      "norm_score": 0.5248,
+      "snippet": "...As FEVER is a classiﬁcation task, both RAG models are equivalent. Model NQ TQA WQ CT Jeopardy-QGen MSMarco FVR-3 FVR-2 Exact Match B-1 QB-1 R-L B-1 Label Accuracy RAG-Token-BM25 29.7 41.5 32.1 33.1 17.5 22.3 55.5 48.4 75.1 91.6RAG-Sequence-BM25 31.8 44.1 36.6 33.8 11.1 19.5 56.5 46.9..."
+    },
+    {
+      "chunk_id": "rag:p19:c0",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 3.5108,
+      "norm_score": 0.3943,
+      "snippet": "Table 7: Number of instances in the datasets used. *A hidden subset of this data is used for evaluation Task Train Development Test Natural Questions 79169 8758 3611 TriviaQA 78786 8838 11314 WebQuestions 3418 362 2033 CuratedTrec 635 134 635 Jeopardy Question Generation 97392 13714 26849\nMS-MARCO..."
+    },
+    {
+      "chunk_id": "rag:p13:c2",
+      "paper_id": "rag",
+      "page": 13,
+      "score": 2.8647,
+      "norm_score": 0.3217,
+      "snippet": "...Arora, Suman Banerjee, and Mitesh M. Khapra. Towards exploiting background knowledge for building conversation systems. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2322–2332, Brussels, Belgium, October-November 2018. Association for Computational..."
+    },
+    {
+      "chunk_id": "dpr:p2:c1",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 8.8491,
+      "norm_score": 1.0,
+      "snippet": "ting question-passage pairs is sufﬁcient to greatly outperform BM25. Our empirical results also suggest that additional pretraining may not be needed. Second, we verify that, in the context of open-domain question answering, a higher retrieval precision indeed translates to a higher end-to-end QA..."
+    },
+    {
+      "chunk_id": "dpr:p9:c2",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 8.5022,
+      "norm_score": 0.9608,
+      "snippet": "...and T5 (Raffel et al., 2019), achieving good performance on open-domain QA and other knowledge-intensive tasks.\n8 Conclusion In this work, we demonstrated that dense retrieval can outperform and potentially replace the traditional sparse retrieval component in open-domain question answering. While..."
+    },
+    {
+      "chunk_id": "dpr:p5:c2",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 6.6279,
+      "norm_score": 0.749,
+      "snippet": "...Retriever top-k accuracy with different numbers of training examples used in our dense passage retriever vs BM25. The results are measured on the development set of Natural Questions. Our DPR trained using 1,000 examples already outperforms BM25. tiple datasets, TREC, the smallest dataset of the..."
+    },
+    {
+      "chunk_id": "dpr:p6:c0",
+      "paper_id": "dpr",
+      "page": 6,
+      "score": 6.3433,
+      "norm_score": 0.7168,
+      "snippet": "Sample efﬁciency We explore how many training examples are needed to achieve good passage retrieval performance. Figure 1 illustrates the top-k retrieval accuracy with respect to different numbers of training examples, measured on the development set of Natural Questions. As is shown, a dense..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 5.7755,
+      "norm_score": 0.6527,
+      "snippet": "...of questions and relevant passages, Lee et al. (2019) jointly train the question encoder and reader. Their approach outperforms the BM25 plus reader paradigm on multiple open-domain QA datasets in QA accuracy, and is further extended by REALM (Guu et al., 2020), which includes tuning the passage..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 4.0118,
+      "norm_score": 0.4534,
+      "snippet": "...all pairs of questions and passages in a batch. Our Dense Passage Retriever (DPR) is exceptionally strong. It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs...."
+    },
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 3.9229,
+      "norm_score": 0.4433,
+      "snippet": "...56.8 42.4 49.4 24.1 BM25+DPR 38.8 57.9 41.1 50.6 35.8 Table 4: End-to-end QA (Exact Match) Accuracy. The ﬁrst block of results are copied from their cited papers. REALMWiki and REALMNews are the same model but pretrained on Wikipedia and CC-News, respectively. Single and Multi denote that our Dense..."
+    },
+    {
+      "chunk_id": "dpr:p1:c2",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 3.6676,
+      "norm_score": 0.4145,
+      "snippet": "...needs a large number of labeled pairs of question and contexts. Dense retrieval methods have thus never be shown to outperform TF-IDF/BM25 for opendomain QA before ORQA (Lee et al., 2019), which proposes a sophisticated inverse cloze task (ICT) objective, predicting the blocks that contain the..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.2364,
+      "norm_score": 1.0,
+      "snippet": "...can reach 46.0 EM on NaturalQuestions, using 147 GPU hours, compared to 425 GPU hours when training on 100 passages.\n5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model...."
+    },
+    {
+      "chunk_id": "fid:p5:c0",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 3.7985,
+      "norm_score": 0.8966,
+      "snippet": "...of retrieved passages. In particular, we observe that increasing the number of passages from 10 to 100 leads to 6% improvement on TriviaQA and 3.5% improvement on NaturalQuestions. On the other hand, the performance of most extractive models seems to peak around 10 to 20 passages (Wang et al.,..."
+    },
+    {
+      "chunk_id": "fid:p2:c1",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 3.7681,
+      "norm_score": 0.8895,
+      "snippet": "...scores. Passage retrieval is an important step in open domain question answering, and is an active area of research to improve QA systems. Initially, sparse representations based on TF/IDF were used to retrieve support documents (Chen et al., 2017). Lee et al. (2018) introduced a supervised..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 3.077,
+      "norm_score": 0.7263,
+      "snippet": "...and testing, we retrieve 100 passages (unless said otherwise), and truncate them to 250 word pieces. Following the results of Karpukhin et al. (2020), passages are retrieved with DPR for NQ and TriviaQA, and with BM25 for SQuAD. We generate answers by using greedy decoding. Comparison to..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 1.2882,
+      "norm_score": 0.3041,
+      "snippet": "...the retrieved passages in addition to the question. While conceptually simple, this method sets new state-ofthe-art results on the TriviaQA and NaturalQuestions benchmarks. In particular, we show that the performance of our method signiﬁcantly improves when the number of retrieved passages..."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 1.1582,
+      "norm_score": 0.2734,
+      "snippet": "...much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of..."
+    },
+    {
+      "chunk_id": "fid:p3:c1",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 1.1438,
+      "norm_score": 0.27,
+      "snippet": "...Fusion-in-Decoder (large) 51.4 67.6 80.1 56.7 63.2 Table 1: Comparison to state-of-the-art. On TriviaQA, we report results on the open domain test set (left), and on the hidden test set (right), competitions.codalab.org/competitions/17208#results). Retrieval. For the retrieval of support passages,..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 0.9547,
+      "norm_score": 0.2254,
+      "snippet": "5 or BART (Raffel et al., 2019; Lewis et al., 2019). The model takes as input the question, as well as the support passages, and generates the answer. More precisely, each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the..."
+    },
+    {
+      "chunk_id": "rag:p2:c1",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 7.0398,
+      "norm_score": 1.0,
+      "snippet": "...by using pre-trained access mechanisms, the ability to access knowledge is present without additional training. Our results highlight the beneﬁts of combining parametric and non-parametric memory with generation for knowledge-intensive tasks—tasks that humans could not reasonably be expected to..."
+    },
+    {
+      "chunk_id": "rag:p2:c2",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 6.7627,
+      "norm_score": 0.9606,
+      "snippet": "ng objectives on TriviaQA [24]. Despite these being extractive tasks, we ﬁnd that unconstrained generation outperforms previous extractive approaches. For knowledge-intensive generation, we experiment with MS-MARCO [1] and Jeopardy question generation, and we ﬁnd that our models generate responses..."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 5.8322,
+      "norm_score": 0.8285,
+      "snippet": "...Abstract Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when ﬁne-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on..."
+    },
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 5.3975,
+      "norm_score": 0.7667,
+      "snippet": "...NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classiﬁcation tasks in the GLUE benchmarks [60, 61] after ﬁne-tuning [49, 8]. GPT-2 [50] later showed that a single, left-to-right,..."
+    },
+    {
+      "chunk_id": "rag:p17:c0",
+      "paper_id": "rag",
+      "page": 17,
+      "score": 4.2779,
+      "norm_score": 0.6077,
+      "snippet": "...QA we report test numbers using 15 retrieved documents for RAG-Token models. For RAG-Sequence models, we report test results using 50 retrieved documents, and we use the Thorough Decoding approach since answers are generally short. We use greedy decoding for QA as we did not ﬁnd beam search..."
+    },
+    {
+      "chunk_id": "rag:p19:c1",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 4.0014,
+      "norm_score": 0.5684,
+      "snippet": "...parameters. The T5 model with the closest number of parameters to our models is T5-large (770M parameters), which achieves a score of 28.9 EM on Natural Questions [52], substantially below the 44.5 that RAG-Sequence achieves, indicating that hybrid parametric/nonparametric models require far fewer..."
+    },
+    {
+      "chunk_id": "rag:p3:c2",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 3.4939,
+      "norm_score": 0.4963,
+      "snippet": "...pre-trained using a denoising objective and a variety of different noising functions. It has obtained state-of-the-art results on a diverse set of generation tasks and outperforms comparably-sized T5 models [32]. We refer to the BART generator parameters θ as the parametric memory henceforth.\n2.4..."
+    },
+    {
+      "chunk_id": "rag:p1:c1",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 3.248,
+      "norm_score": 0.4614,
+      "snippet": "d set the state of the art on three open domain QA tasks, outperforming parametric seq2seq models and task-speciﬁc retrieve-and-extract architectures. For language generation tasks, we ﬁnd that RAG models generate more speciﬁc, diverse and factual language than a state-of-the-art parametric-only..."
+    },
+    {
+      "chunk_id": "dpr:p8:c3",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 5.1666,
+      "norm_score": 1.0,
+      "snippet": "s to only marginal loss in exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup.\n7 Related Work Passage retrieval has been an important component for open-domain QA (Voorhees, 1999). It not only effectively reduces the search space for answer..."
+    },
+    {
+      "chunk_id": "dpr:p9:c0",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 4.6312,
+      "norm_score": 0.8964,
+      "snippet": "...scores to semantically relevant text pairs, even without exact token matching. The dense representation alone, however, is typically inferior to the sparse one. While not the focus of this work, dense representations from pretrained models, along with cross-attention mechanisms, have also been..."
+    },
+    {
+      "chunk_id": "dpr:p7:c0",
+      "paper_id": "dpr",
+      "page": 7,
+      "score": 3.8631,
+      "norm_score": 0.7477,
+      "snippet": "...on 21-million passages is resource intensive, but can be easily parallelized, taking roughly 8.8 hours on 8 GPUs. However, building the FAISS index on 21-million vectors on a single server takes 8.5 hours. In comparison, building an inverted index using Lucene is much cheaper and takes only about..."
+    },
+    {
+      "chunk_id": "dpr:p8:c2",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 3.6109,
+      "norm_score": 0.6989,
+      "snippet": "eval model using pairs of questions and answers. The additional pretraining tasks are likely more useful only when the target training sets are small. Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the..."
+    },
+    {
+      "chunk_id": "dpr:p4:c2",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 3.142,
+      "norm_score": 0.6081,
+      "snippet": "reading comprehension. Annotators were presented with a Wikipedia paragraph, and asked to write questions that could be answered from the given text. Although SQuAD has been used previously for open-domain QA research, it is not ideal because many questions lack context in absence of the provided..."
+    },
+    {
+      "chunk_id": "dpr:p1:c2",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 2.4837,
+      "norm_score": 0.4807,
+      "snippet": "...efﬁciently using maximum inner product search (MIPS) algorithms (e.g., Shrivastava and Li (2014); Guo et al. (2016)). However, it is generally believed that learning a good dense vector representation needs a large number of labeled pairs of question and contexts. Dense retrieval methods have thus..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 2.4232,
+      "norm_score": 0.469,
+      "snippet": "...additional pretraining or complex joint training schemes. DPR has also been used as an important module in very recent work. For instance, extending the idea of leveraging hard negatives, Xiong et al. (2020a) use the retrieval model trained in the previous iteration to discover new negatives and..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 2.1596,
+      "norm_score": 0.418,
+      "snippet": "QA datasets, it also suffers from two weaknesses. First, ICT pretraining is computationally intensive and it is not completely clear that regular sentences are good surrogates of questions in the objective function. Second, because the context encoder is not ﬁne-tuned using pairs of questions and..."
+    },
+    {
+      "chunk_id": "fid:p1:c2",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 5.8499,
+      "norm_score": 1.0,
+      "snippet": "...2018; Devlin et al., 2019), and predict a span as answer. Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a). In this paper,..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.6782,
+      "norm_score": 0.7997,
+      "snippet": "...this approach is competitive with existing methods, and that it scales well with the number of retrieved passages. In future work, we plan to make this model more efﬁcient, in particular when scaling to large number of support passages. We also plan to integrate the retrieval in our model, and to..."
+    },
+    {
+      "chunk_id": "fid:p1:c1",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 3.8247,
+      "norm_score": 0.6538,
+      "snippet": "idence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.\n1 Introduction Recently, several works have shown that factual information can be extracted from large scale language models trained on vast quantities of data..."
+    },
+    {
+      "chunk_id": "fid:p2:c1",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 3.7978,
+      "norm_score": 0.6492,
+      "snippet": "...that generative models are good at combining evidence from multiple passages, compared to extractive ones.\n2 Related work Open domain question answering is the task of answering general domain questions, in which the evidence is not given as input to the system. While being a longstanding problem..."
+    },
+    {
+      "chunk_id": "fid:p2:c2",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 2.9795,
+      "norm_score": 0.5093,
+      "snippet": "...information such as the Wikipedia or Wikidata graphs (Min et al., 2019b; Asai et al., 2020). Recently, multiple works show that retrieval systems entirely based on dense representation and approximate nearest neighbors were competitive with traditional approaches. Such models can be trained using..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 2.1423,
+      "norm_score": 0.3662,
+      "snippet": "...of the resulting representations of all the retrieved passages. The model thus performs evidence fusion in the decoder only, and we refer to it as Fusion-in-Decoder. By processing passages independently in the encoder, but jointly in the decoder, this method differs from Min et al. (2020) and Lewis..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 1.9908,
+      "norm_score": 0.3403,
+      "snippet": "...that generative models are good at combining evidence from multiple passages, compared to extractive ones.\n2 Related work"
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 1.3887,
+      "norm_score": 0.2374,
+      "snippet": "...for open domain question answering. We observe that while conceptually simple, this method outperforms existing work on the NaturalQuestion and TriviaQA benchmarks. In particular, generative models seem to perform well when evidence from multiple passages need to be aggregated, compared to..."
+    },
+    {
+      "chunk_id": "rag:p9:c2",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 8.6663,
+      "norm_score": 1.0,
+      "snippet": "rather than related training pairs. This said, RAG techniques may work well in these settings, and could represent promising future work.\n6 Discussion In this work, we presented hybrid generation models with access to parametric and non-parametric memory. We showed that our RAG models obtain state..."
+    },
+    {
+      "chunk_id": "rag:p9:c1",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 6.9514,
+      "norm_score": 0.8021,
+      "snippet": "based Architectures Our document index can be seen as a large external memory for neural networks to attend to, analogous to memory networks [64, 55]. Concurrent work [14] learns to retrieve a trained embedding for each entity in the input, rather than to retrieve raw text as in our work. Other..."
+    },
+    {
+      "chunk_id": "rag:p18:c1",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 4.9343,
+      "norm_score": 0.5694,
+      "snippet": "...The FEVER task traditionally has two sub-tasks. The ﬁrst is to classify the claim as either \"Supported\", \"Refuted\" or \"Not Enough Info\", which is the task we explore in the main paper. FEVER’s other sub-task involves extracting sentences from Wikipedia as evidence supporting the classiﬁcation..."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 3.8288,
+      "norm_score": 0.4418,
+      "snippet": "...factual knowledge in their parameters, and achieve state-of-the-art results when ﬁne-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-speciﬁc architectures...."
+    },
+    {
+      "chunk_id": "rag:p7:c1",
+      "paper_id": "rag",
+      "page": 7,
+      "score": 3.5311,
+      "norm_score": 0.4074,
+      "snippet": "...Question Gener -ation Washington BART ?This state has the largest number of counties in the U.S. RAG-T It’s the only U.S. state named for a U.S. president RAG-S It’s the state where you’ll ﬁnd Mount Rainier National Park The Divine Comedy BART *This epic poem by Dante is divided into 3 parts: the..."
+    },
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 3.1447,
+      "norm_score": 0.3629,
+      "snippet": "General-Purpose Architectures for NLP Prior work on general-purpose architectures for NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classiﬁcation tasks in the GLUE benchmarks [60, 61]..."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 2.998,
+      "norm_score": 0.3459,
+      "snippet": "The Divine Comedy (x) q Query Encoder q(x) MIPS pθ Generator pθ (Parametric) Marginalize This 14th century work is divided into 3 sections: \"Inferno\", \"Purgatorio\" & \"Paradiso\" (y) End-to-End Backprop through q and pθ Barack Obama was born in Hawaii.(x) Fact Veriﬁcation: Fact Query supports (y)..."
+    },
+    {
+      "chunk_id": "rag:p4:c3",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 2.8605,
+      "norm_score": 0.3301,
+      "snippet": "...knowledge. We also compare to “Closed-Book QA” approaches [52], which, like RAG, generate answers, but which do not exploit retrieval, instead relying purely on parametric knowledge. We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24]. WebQuestions..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 9,
+      "chunk_id": "dpr:p9:c0",
+      "snippet": "Using labeled pairs of queries and documents, discriminatively trained dense encoders have become popular recently (Yih et al., 2011; Huang et al., 2013; Gillick et al., 2019), with applications to cross-lingual document retrieval, ad relevance prediction, Web search and entity retrieval. Such approaches complement the sparse vector methods as they can potentially give high similarity scores to semantically relevant text pairs, even without exact token matching."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c1",
+      "snippet": "Retrieval based approaches were previously considered in the context of open domain question answering with extractive models (Chen et al., 2017)."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 9,
+      "chunk_id": "rag:p9:c0",
+      "snippet": "For further improvement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative and generative tasks."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 4,
+      "chunk_id": "dpr:p4:c1",
+      "snippet": "4.2 Question Answering Datasets We use the same five QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019)."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 5,
+      "chunk_id": "fid:p5:c0",
+      "snippet": "In Table 2, we report the performance obtained by training with different numbers of passages, while testing with 100 passages."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 4,
+      "chunk_id": "rag:p4:c2",
+      "snippet": "We consider k∈{5, 10} for training and set k for test time using dev data."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 8,
+      "chunk_id": "dpr:p8:c2",
+      "snippet": "We also note that we found k = 50 to be optimal for NQ, and k = 10 leads to only marginal loss in exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 4,
+      "chunk_id": "fid:p4:c0",
+      "snippet": "Predicted answers are evaluated with the standard exact match metric (EM), as introduced by Rajpurkar et al. (2016)."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 4,
+      "chunk_id": "rag:p4:c3",
+      "snippet": "We use the same train/dev/test splits as prior work [31, 26] and report Exact Match (EM) scores."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 2,
+      "chunk_id": "dpr:p2:c0",
+      "snippet": "It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs. 33.3%) in the open Natural Questions setting (Lee et al., 2019; Kwiatkowski et al., 2019)."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 5,
+      "chunk_id": "fid:p5:c1",
+      "snippet": "5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 2,
+      "chunk_id": "rag:p2:c1",
+      "snippet": "Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24]."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 9,
+      "chunk_id": "dpr:p9:c0",
+      "snippet": "The dense representation alone, however, is typically inferior to the sparse one."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c2",
+      "snippet": "Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a)."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 9,
+      "chunk_id": "rag:p9:c2",
+      "snippet": "This said, RAG techniques may work well in these settings, and could represent promising future work."
+    }
+  ],
+  "output": {
+    "papers": [
+      "dpr",
+      "fid",
+      "rag"
+    ],
+    "dimensions": [
+      "方法",
+      "数据集",
+      "评价指标",
+      "主要结论",
+      "局限"
+    ],
+    "cells": [
+      [
+        {
+          "dimension": "方法",
+          "paper_id": "dpr",
+          "text": "Using labeled pairs of queries and documents, discriminatively trained dense encoders have become popular recently (Yih et al., 2011; Huang et al., 2013; Gillick et al., 2019), with applications",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 9,
+            "chunk_id": "dpr:p9:c0",
+            "snippet": "Using labeled pairs of queries and documents, discriminatively trained dense encoders have become popular recently (Yih et al., 2011; Huang et al., 2013; Gillick et al., 2019), with applications to cross-lingual document retrieval, ad relevance prediction, Web search and entity retrieval. Such approaches complement the sparse vector methods as they can potentially give high similarity scores to semantically relevant text pairs, even without exact token matching."
+          }
+        },
+        {
+          "dimension": "方法",
+          "paper_id": "fid",
+          "text": "Retrieval based approaches were previously considered in the context of open domain question answering with extractive models (Chen et al., 2017).",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 1,
+            "chunk_id": "fid:p1:c1",
+            "snippet": "Retrieval based approaches were previously considered in the context of open domain question answering with extractive models (Chen et al., 2017)."
+          }
+        },
+        {
+          "dimension": "方法",
+          "paper_id": "rag",
+          "text": "For further improvement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 9,
+            "chunk_id": "rag:p9:c0",
+            "snippet": "For further improvement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative and generative tasks."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "数据集",
+          "paper_id": "dpr",
+          "text": "4.2 Question Answering Datasets We use the same five QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019).",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 4,
+            "chunk_id": "dpr:p4:c1",
+            "snippet": "4.2 Question Answering Datasets We use the same five QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019)."
+          }
+        },
+        {
+          "dimension": "数据集",
+          "paper_id": "fid",
+          "text": "In Table 2, we report the performance obtained by training with different numbers of passages, while testing with 100 passages.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 5,
+            "chunk_id": "fid:p5:c0",
+            "snippet": "In Table 2, we report the performance obtained by training with different numbers of passages, while testing with 100 passages."
+          }
+        },
+        {
+          "dimension": "数据集",
+          "paper_id": "rag",
+          "text": "We consider k∈{5, 10} for training and set k for test time using dev data.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 4,
+            "chunk_id": "rag:p4:c2",
+            "snippet": "We consider k∈{5, 10} for training and set k for test time using dev data."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "评价指标",
+          "paper_id": "dpr",
+          "text": "We also note that we found k = 50 to be optimal for NQ, and k = 10 leads to only marginal loss in exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 8,
+            "chunk_id": "dpr:p8:c2",
+            "snippet": "We also note that we found k = 50 to be optimal for NQ, and k = 10 leads to only marginal loss in exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup."
+          }
+        },
+        {
+          "dimension": "评价指标",
+          "paper_id": "fid",
+          "text": "Predicted answers are evaluated with the standard exact match metric (EM), as introduced by Rajpurkar et al. (2016).",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 4,
+            "chunk_id": "fid:p4:c0",
+            "snippet": "Predicted answers are evaluated with the standard exact match metric (EM), as introduced by Rajpurkar et al. (2016)."
+          }
+        },
+        {
+          "dimension": "评价指标",
+          "paper_id": "rag",
+          "text": "We use the same train/dev/test splits as prior work [31, 26] and report Exact Match (EM) scores.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 4,
+            "chunk_id": "rag:p4:c3",
+            "snippet": "We use the same train/dev/test splits as prior work [31, 26] and report Exact Match (EM) scores."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "主要结论",
+          "paper_id": "dpr",
+          "text": "It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs. 33.3%)",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 2,
+            "chunk_id": "dpr:p2:c0",
+            "snippet": "It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs. 33.3%) in the open Natural Questions setting (Lee et al., 2019; Kwiatkowski et al., 2019)."
+          }
+        },
+        {
+          "dimension": "主要结论",
+          "paper_id": "fid",
+          "text": "5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 5,
+            "chunk_id": "fid:p5:c1",
+            "snippet": "5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model."
+          }
+        },
+        {
+          "dimension": "主要结论",
+          "paper_id": "rag",
+          "text": "Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 2,
+            "chunk_id": "rag:p2:c1",
+            "snippet": "Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24]."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "局限",
+          "paper_id": "dpr",
+          "text": "The dense representation alone, however, is typically inferior to the sparse one.",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 9,
+            "chunk_id": "dpr:p9:c0",
+            "snippet": "The dense representation alone, however, is typically inferior to the sparse one."
+          }
+        },
+        {
+          "dimension": "局限",
+          "paper_id": "fid",
+          "text": "Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 1,
+            "chunk_id": "fid:p1:c2",
+            "snippet": "Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a)."
+          }
+        },
+        {
+          "dimension": "局限",
+          "paper_id": "rag",
+          "text": "This said, RAG techniques may work well in these settings, and could represent promising future work.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 9,
+            "chunk_id": "rag:p9:c2",
+            "snippet": "This said, RAG techniques may work well in these settings, and could represent promising future work."
+          }
+        }
+      ]
+    ]
+  },
+  "termination_reason": "success",
+  "duration_ms": 48,
+  "error": null
+}

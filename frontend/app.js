@@ -1,5 +1,5 @@
 /* 文献阅读与整理助手前端逻辑
- * 分区：api / state / render / events / mock
+ * 分区：api / state / render / evidence-drawer / events / mock
  * 安全：所有动态文本均使用 textContent / createElement，禁止 innerHTML 注入。
  */
 (function () {
@@ -12,7 +12,10 @@
     papers: [],
     mode: "offline",
     mock: false,
-    tab: "qa"
+    tab: "qa",
+    evidence: {},
+    currentEvidence: null,
+    lastFocus: null
   };
 
   /* ============ api ============ */
@@ -78,6 +81,35 @@
     bar.classList.add("hidden");
   }
 
+  /* ============ dashboard ============ */
+  function setStat(id, value) {
+    var node = byId(id);
+    if (!node) return;
+    if (value === undefined || value === null || value === "") {
+      node.textContent = "--";
+    } else {
+      node.textContent = String(value);
+    }
+  }
+
+  function applyHealth(health) {
+    var h = health || {};
+    setMode(h.mode || "offline");
+    setStat("stat-papers", h.paper_count);
+    setStat("stat-pages", h.page_count);
+    setStat("stat-chunks", h.chunk_count);
+    setStat("stat-traces", h.trace_count);
+    setStat("stat-mode", h.mode);
+    setStat("stat-mcp", h.mcp_tool);
+    byId("health").textContent = "索引：" + (h.index_loaded ? "已加载" : "未加载");
+  }
+
+  function setDashboardUnavailable() {
+    ["stat-papers", "stat-pages", "stat-chunks", "stat-traces", "stat-mode", "stat-mcp"].forEach(function (id) {
+      setStat(id, null);
+    });
+  }
+
   function renderPaperList(papers) {
     var ul = byId("paper-list");
     ul.textContent = "";
@@ -102,7 +134,6 @@
     qaGroup.textContent = "";
     cmpGroup.textContent = "";
 
-    // 元数据下拉保留"全部"选项
     while (metaSel.options.length > 1) metaSel.remove(1);
 
     papers.forEach(function (p) {
@@ -138,6 +169,139 @@
     return out;
   }
 
+  /* ============ evidence index & drawer ============ */
+  function buildEvidenceIndex(data, hits) {
+    state.evidence = {};
+    var scoreMap = {};
+    (hits || []).forEach(function (hit) {
+      if (hit && hit.chunk_id) {
+        var s = hit.score;
+        if (scoreMap[hit.chunk_id] === undefined || s > scoreMap[hit.chunk_id]) {
+          scoreMap[hit.chunk_id] = s;
+        }
+      }
+    });
+
+    function add(c) {
+      if (!c || !c.chunk_id) return;
+      var rec = state.evidence[c.chunk_id];
+      if (!rec) {
+        rec = {
+          paper_id: c.paper_id,
+          paper_name: c.paper_name,
+          page: c.page,
+          chunk_id: c.chunk_id,
+          snippet: c.snippet || "",
+          score: null
+        };
+        state.evidence[c.chunk_id] = rec;
+      }
+      if (!rec.snippet && c.snippet) rec.snippet = c.snippet;
+      if (scoreMap[c.chunk_id] !== undefined) rec.score = scoreMap[c.chunk_id];
+    }
+
+    if (!data) return;
+    if (Array.isArray(data.citations)) data.citations.forEach(add);
+    if (data.evidence && typeof data.evidence === "object") {
+      Object.keys(data.evidence).forEach(function (k) {
+        (data.evidence[k] || []).forEach(add);
+      });
+    }
+    if (Array.isArray(data.cells)) {
+      data.cells.forEach(function (row) {
+        (row || []).forEach(function (cell) {
+          if (cell && cell.source) add(cell.source);
+        });
+      });
+    }
+  }
+
+  function citeBtn(c) {
+    var name = c.paper_name || (c.paper_id ? String(c.paper_id).toUpperCase() : "论文");
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "cite-btn";
+    btn.textContent = name + " · 第 " + c.page + " 页 · " + (c.chunk_id || "");
+    btn.setAttribute("aria-label", "查看引用证据：" + name + " 第 " + c.page + " 页 " + (c.chunk_id || ""));
+    btn.addEventListener("click", function () { openEvidence(c, btn); });
+    return btn;
+  }
+
+  function openEvidence(c, trigger) {
+    var rec = state.evidence[c.chunk_id] || c;
+    state.currentEvidence = rec;
+    state.lastFocus = trigger || null;
+
+    var paperText = rec.paper_name
+      ? rec.paper_name + (rec.paper_id ? "（" + rec.paper_id + "）" : "")
+      : (rec.paper_id || "-");
+    byId("drawer-paper").textContent = paperText;
+    byId("drawer-page").textContent = rec.page !== undefined && rec.page !== null ? "第 " + rec.page + " 页" : "-";
+    byId("drawer-chunk").textContent = rec.chunk_id || "-";
+    byId("drawer-score").textContent = rec.score !== undefined && rec.score !== null ? String(rec.score) : "—";
+    byId("drawer-snippet").textContent = rec.snippet || "（无可用片段）";
+    byId("drawer-copied").classList.add("hidden");
+
+    byId("evidence-overlay").classList.remove("hidden");
+    var drawer = byId("evidence-drawer");
+    drawer.classList.remove("hidden");
+    drawer.classList.add("open");
+    drawer.setAttribute("aria-hidden", "false");
+    document.body.classList.add("drawer-open");
+    byId("drawer-close").focus();
+  }
+
+  function closeEvidence() {
+    var drawer = byId("evidence-drawer");
+    byId("evidence-overlay").classList.add("hidden");
+    drawer.classList.add("hidden");
+    drawer.classList.remove("open");
+    drawer.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("drawer-open");
+    if (state.lastFocus && typeof state.lastFocus.focus === "function") {
+      state.lastFocus.focus();
+    }
+    state.lastFocus = null;
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+
+  function copyCurrentCitation() {
+    var rec = state.currentEvidence;
+    if (!rec) return;
+    var name = rec.paper_name || (rec.paper_id ? String(rec.paper_id).toUpperCase() : "论文");
+    var text = name + ", p." + rec.page + ", " + rec.chunk_id;
+    var done = function () { byId("drawer-copied").classList.remove("hidden"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); done(); });
+    } else {
+      fallbackCopy(text);
+      done();
+    }
+  }
+
+  function bindDrawer() {
+    byId("drawer-close").addEventListener("click", closeEvidence);
+    byId("evidence-overlay").addEventListener("click", closeEvidence);
+    byId("drawer-copy").addEventListener("click", copyCurrentCitation);
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && !byId("evidence-drawer").classList.contains("hidden")) {
+        closeEvidence();
+      }
+    });
+  }
+
+  /* ============ capability render ============ */
   function renderQA(data) {
     var box = byId("qa-result");
     box.textContent = "";
@@ -151,10 +315,7 @@
     var ul = el("ul", "citation-list");
     cits.forEach(function (c) {
       var li = el("li");
-      var head = el("div", "cite-head", (c.paper_name || c.paper_id) + " · 第 " + c.page + " 页 · ");
-      head.appendChild(el("span", "chunk-id", c.chunk_id || ""));
-      li.appendChild(head);
-      li.appendChild(el("div", "cite-snippet", c.snippet || ""));
+      li.appendChild(citeBtn(c));
       ul.appendChild(li);
     });
     box.appendChild(ul);
@@ -181,8 +342,9 @@
       field.appendChild(el("p", null, data[key] || "原文未明确说明"));
       var evs = (data.evidence && data.evidence[key]) || [];
       if (evs.length) {
-        var text = evs.map(function (e) { return "第 " + e.page + " 页 [" + e.chunk_id + "]"; }).join("；");
-        field.appendChild(el("div", "ev", "证据：" + text));
+        var ev = el("div", "ev");
+        evs.forEach(function (e) { ev.appendChild(citeBtn(e)); });
+        field.appendChild(ev);
       }
       grid.appendChild(field);
     });
@@ -193,6 +355,7 @@
     var box = byId("compare-result");
     box.textContent = "";
     if (!data) return;
+    var scroll = el("div", "table-scroll");
     var table = el("table", "compare");
     var thead = el("thead");
     var hr = el("tr");
@@ -210,18 +373,19 @@
       (data.papers || []).forEach(function (pid, pi) {
         var td = el("td");
         var cell = (data.cells && data.cells[di] && data.cells[di][pi]) || {};
-        td.appendChild(el("span", null, cell.text || "未找到依据"));
+        td.appendChild(el("span", "cell-text", cell.text || "未找到依据"));
         if (cell.source) {
-          td.appendChild(
-            el("span", "cell-src", "来源：第 " + cell.source.page + " 页 [" + cell.source.chunk_id + "]")
-          );
+          var wrap = el("span", "cell-src-wrap");
+          wrap.appendChild(citeBtn(cell.source));
+          td.appendChild(wrap);
         }
         tr.appendChild(td);
       });
       tbody.appendChild(tr);
     });
     table.appendChild(tbody);
-    box.appendChild(table);
+    scroll.appendChild(table);
+    box.appendChild(scroll);
   }
 
   function renderMetadata(data) {
@@ -252,6 +416,7 @@
     setTrace(res.trace_id);
     if (res.ok) {
       clearError();
+      buildEvidenceIndex(res.data, res.retrieval_hits || []);
       renderFn(res.data);
     } else {
       var err = res.error || {};
@@ -360,16 +525,6 @@
     populateSelectors(state.papers);
   }
 
-  function applyHealth(health) {
-    var h = health || {};
-    setMode(h.mode || "offline");
-    var div = byId("health");
-    div.textContent =
-      "索引：" + (h.index_loaded ? "已加载" : "未加载") +
-      " · 论文：" + (h.paper_count || 0) +
-      " · 片段：" + (h.chunk_count || 0);
-  }
-
   function enableMock() {
     state.mock = true;
     setMode("mock");
@@ -382,6 +537,7 @@
     return api.get("/api/health")
       .then(function (h) {
         if (h && h.ok) applyHealth(h.data);
+        else setDashboardUnavailable();
         return api.get("/api/papers");
       })
       .then(function (p) {
@@ -393,6 +549,7 @@
         }
       })
       .catch(function () {
+        setDashboardUnavailable();
         enableMock();
         showError("后端不可达，已切换到 mock 演示数据");
       });
@@ -401,6 +558,7 @@
   function init() {
     bindTabs();
     bindActions();
+    bindDrawer();
     var params = new URLSearchParams(window.location.search);
     if (params.get("mock") === "1") {
       byId("mock-toggle").checked = true;

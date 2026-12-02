@@ -57,7 +57,7 @@
 
 ## 7. 最终验证结果
 
-- `python -m unittest discover -s tests -v`：**70/70 通过**（原 56 + 新增维度/MCP/速读卡质量用例 14）。
+- `python -m unittest discover -s tests -v`：**78/78 通过**（原 56 + 验收修复新增 14 + 第三轮 UI 迭代新增 8）。
 - `python scripts/build_index.py`：5 篇 / 83 页 / **243 chunks**。
 - `python scripts/generate_traces.py`：qa 3 / card 5 / compare 15 条引用，全部可回溯。
 - `python scripts/check_mcp.py`：initialize / tools/list / tools/call 均 `ok=True`，生成 `evidence/mcp-call.json`（redacted）。
@@ -69,3 +69,15 @@
 - 未执行外部网络请求（offline 模式）。
 - 未提交任何 API Key；`config.json` 由 `.gitignore` 忽略。
 - 未用演示数据覆盖真实索引。
+
+## 9. 第三轮 UI 迭代（CodeArts）
+
+- 本轮需求（两次 UI 迭代合述）：
+  - **首屏项目仪表盘**：主内容区顶部横向指标带，展示 论文数 / 总页数 / Chunks / 真实 Trace / 运行模式 / MCP 元数据 六项指标，数据来自 `GET /api/health`，加载中占位、失败显示 `--`，不写死数值。
+  - **引用可点击并打开证据抽屉**：问答 citation、速读卡字段 evidence、对比表 `cell.source` 均可点击；点击从右侧打开证据抽屉，显示论文名/ID、页码、chunk_id、完整 snippet、检索分数，并提供「复制引用」（如 `DPR, p.5, dpr:p5:c0`）；支持关闭按钮 / 点击遮罩 / Esc 关闭，打开时锁定 body 滚动、关闭后焦点回到触发按钮。
+  - **视觉优化与移动端适配**：深蓝/蓝/青绿/琥珀配色；圆角 ≤ 8px、8px 间距；segmented 标签页；对比表 sticky 表头/首列与行 hover；移动端仪表盘 2 列、抽屉底部弹出不遮满、对比表横向滚动。
+- 实际修改文件：`frontend/index.html`、`frontend/app.js`、`frontend/styles.css`、`backend/api/handlers.py`（`/api/health` 新增 `page_count`/`trace_count`/`skills_count`/`mcp_tool` 等字段）、`tests/test_api.py`（`test_health_fields`）、`tests/test_frontend_contract.py`（证据抽屉静态契约，后补 hidden 回归断言，现 7 项），以及相关文档（`README.md`、`docs/test-report.md`、`docs/acceptance-evidence.md`、`prompts/ui-iteration.md`）。
+- 回归修补：修复首屏证据抽屉与遮罩误显示为打开、抽屉空白的问题——通用 `.hidden { display: none; }` 被靠后的 `.drawer { display: flex; }` 覆盖；在 `frontend/styles.css` 增加 `#evidence-drawer.hidden`、`#evidence-overlay.hidden` 的 `display: none !important` 最小修复，并在 `tests/test_frontend_contract.py` 增加静态回归断言（校验隐藏规则存在、抽屉/遮罩初始带 `hidden` 属性）。
+- 测试情况（如实记录）：CodeArts 内运行完整测试时执行通道卡住，随后中止该步骤；改由独立本地验证，实测 `python -m unittest discover -s tests -v` → `Ran 78 tests ... OK`（本地复核结果，非 CodeArts 会话内结果）。
+- 验收截图（本轮重新生成）：`evidence/desktop-initial.png`、`evidence/qa-desktop.png`、`evidence/card-desktop.png`、`evidence/compare-desktop.png`、`evidence/evidence-drawer-desktop.png`、`evidence/mobile-initial.png`。
+- 结课项目演示视频：`evidence/video/course-project-demo.mp4`；GitHub 发布附件：`v1.0-course-demo/course-project-demo.mp4`。

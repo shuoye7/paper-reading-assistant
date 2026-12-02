@@ -27,19 +27,24 @@ python -m unittest discover -s tests -v
 
 | 项 | 数值 |
 | --- | --- |
-| 用例总数 | 70 |
-| 通过 | 70 |
+| 用例总数 | 78 |
+| 通过 | 78 |
 | 跳过 | 0 |
 | 失败 | 0 |
-| 通过率 | 100%（70/70） |
+| 通过率 | 100%（78/78） |
 
 ```
-Ran 70 tests in 0.477s
+Ran 78 tests in 0.241s
 
 OK
 ```
 
-> 说明：首版 56 项；本轮为维度质量、MCP、速读卡质量新增/增补 14 项（`test_dimension.py` 8 项、`test_mcp.py` 5 项、`test_card.py` 质量断言 1 项），合计 70 项，全部通过。
+> 说明：首版 56 项；验收修复新增 14 项（维度 8 / MCP 5 / 速读卡质量 1）合计 70 项；第三轮 UI 迭代新增 `tests/test_frontend_contract.py`（7 项）与 `tests/test_api.py::test_health_fields`（1 项），现共 78 项，全部通过。
+
+## 8. 第三轮 UI 迭代测试补充
+
+- `test_api.py::test_health_fields`：校验 `/api/health` 新增 `page_count`（按论文+页码去重）、`trace_count`(≥3)、`skills_count=2`、`mcp_tool="query_paper_metadata"`、`chunk_count`。
+- `test_frontend_contract.py`：静态校验 `#dashboard` 与 6 指标锚点、证据抽屉 `role="dialog"/aria-modal/aria-labelledby`、`drawer-close/drawer-copy/evidence-overlay`、`openEvidence/closeEvidence/buildEvidenceIndex/copyCurrentCitation`、`Escape`、`drawer-open`（body 锁滚动）、无 `.innerHTML`、复制格式 `, p.`；并回归校验 `#evidence-drawer.hidden`/`#evidence-overlay.hidden` 强制 `display: none !important`、抽屉与遮罩初始带 `hidden` 属性（该文件现共 7 项）。
 
 ## 5. 关键断言覆盖
 

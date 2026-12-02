@@ -519,3 +519,45 @@ T26–T34 → T35（端到端验收运行）
 | A8 | prompts/evidence 交付、56/56 测试报告与验收证据更新 | T31 / T32 / T33 | `prompts/*`、`evidence/codearts-usage.md`、`docs/test-report.md`、`docs/acceptance-evidence.md` |
 | A9 | README 含 MCP/evidence/prompts/真实索引与 trace 验收命令 | T34 | `README.md` |
 | A10 / A11 | 不提交 Key、脱敏记录、无 Key 四能力可用、全量测试通过 | T30 / T35 | 脱敏记录、`test_llm`、`test_agent_flow`、全量测试 |
+---
+
+## 阶段十：第三轮 UI 迭代（证据优先工作台，T36–T40）
+
+> 对应 `spec.md` 第 15 章 / A12、`design.md` 第 4 章。保持原生零构建前端与既有 REST 契约，不启动常驻服务。
+
+### T36 扩展 health 字段与响应附带 retrieval_hits
+- **目标**：`/api/health` 增加 `page_count`(去重)、`trace_count`、`skills_count=2`、`mcp_tool`；编排层响应信封附带 `retrieval_hits`。
+- **涉及文件**：`backend/api/handlers.py`、`backend/agent/orchestrator.py`、`tests/test_api.py`
+- **完成标准**：[ ] `page_count` 按 `(paper_id,page)` 去重；[ ] `trace_count` 统计 `traces/*_trace.json`；[ ] `skills_count=2`、`mcp_tool="query_paper_metadata"`；[ ] 信封含 `retrieval_hits`（默认 `[]`，向后兼容）；[ ] `test_health_fields` 通过。
+- **验证**：`python -m unittest tests.test_api -v`。
+
+### T37 首屏项目仪表盘
+- **目标**：主内容区顶部新增横向指标带（论文数/总页数/chunks/真实 trace/运行模式/MCP 状态）；前端从 health 填值，加载占位、失败 `--`，不写死。
+- **涉及文件**：`frontend/index.html`、`frontend/app.js`、`frontend/styles.css`
+- **完成标准**：[ ] `#dashboard` + 6 指标锚点；[ ] `applyHealth` 填值、`setDashboardUnavailable` 置 `--`；[ ] 桌面横带、移动 2 列。
+- **验证**：`tests/test_frontend_contract.py`；`?mock=1` 页面确认。
+
+### T38 可交互引用证据抽屉
+- **目标**：citation/evidence/cell.source 变为引用按钮；右侧证据抽屉（论文/页码/chunk/完整 snippet/分数），复制格式 `DPR, p.5, dpr:p5:c0`；关闭按钮/遮罩/Esc、body 锁滚动、焦点回归；ARIA 完整；无 innerHTML。
+- **涉及文件**：`frontend/index.html`、`frontend/app.js`、`frontend/styles.css`
+- **完成标准**：[ ] `buildEvidenceIndex/citeBtn/openEvidence/closeEvidence/copyCurrentCitation`；[ ] `role="dialog"/aria-modal/aria-labelledby`；[ ] `Escape`、`drawer-open`；[ ] 无 `.innerHTML`；[ ] 桌面 400px、移动底部抽屉。
+- **验证**：`tests/test_frontend_contract.py`。
+
+### T39 视觉优化与响应式
+- **目标**：深蓝/蓝/青绿/琥珀配色；圆角≤8、8px 间距；segmented tabs；对比表 sticky 表头/首列/hover；引用按钮浅青灰+下划线+焦点环；移动端适配。
+- **涉及文件**：`frontend/styles.css`
+- **完成标准**：[ ] 令牌与间距体系；[ ] `.table-scroll` 横向滚动不溢出；[ ] 移动端仪表盘 2 列、抽屉不遮满整屏、触控尺寸达标。
+- **验证**：页面视觉抽查 + `test_frontend_contract`。
+
+### T40 测试与文档 + 有界验收
+- **目标**：扩展 `test_api`、新增 `test_frontend_contract`；更新 spec/design/tasks 与 `docs/test-report.md`/`docs/acceptance-evidence.md`/`README` 的 UI 迭代说明；运行有界命令。
+- **涉及文件**：`tests/test_api.py`、`tests/test_frontend_contract.py`、`spec.md`、`design.md`、`tasks.md`、`docs/*.md`、`README.md`
+- **完成标准**：[ ] 新增测试通过；[ ] 不覆盖真实索引/trace、不改 PDF；[ ] 有界命令全绿。
+- **验证**：`python -m unittest discover -s tests -v`、`python scripts/build_index.py`、`python scripts/generate_traces.py`、`python scripts/check_mcp.py`（均不启动常驻服务）。
+
+| 验收 | 判定要点 | 任务 | 证据 |
+| --- | --- | --- | --- |
+| A12-1 | health 新字段、前端不写死 | T36/T37 | `backend/api/handlers.py`、`test_health_fields` |
+| A12-2 | 引用抽屉交互完整、复制格式、ARIA、无 innerHTML | T38 | `frontend/app.js`、`test_frontend_contract.py` |
+| A12-3 | 视觉令牌、sticky 表、移动端适配 | T39 | `frontend/styles.css` |
+| A12-4 | 测试与文档更新 | T40 | `tests/`、`docs/`、`README.md` |

@@ -33,18 +33,27 @@
     </aside>
 
     <main class="main">
-      <nav class="tabs" id="tabs">
+      <section id="dashboard" class="dashboard" aria-label="项目统计指标">
+        <div class="stat"><span class="stat-label">论文数</span><span class="stat-value" id="stat-papers">…</span></div>
+        <div class="stat"><span class="stat-label">总页数</span><span class="stat-value" id="stat-pages">…</span></div>
+        <div class="stat"><span class="stat-label">Chunks</span><span class="stat-value" id="stat-chunks">…</span></div>
+        <div class="stat"><span class="stat-label">真实 Trace</span><span class="stat-value" id="stat-traces">…</span></div>
+        <div class="stat"><span class="stat-label">运行模式</span><span class="stat-value" id="stat-mode">…</span></div>
+        <div class="stat"><span class="stat-label">MCP 元数据</span><span class="stat-value" id="stat-mcp">…</span></div>
+      </section>
+
+      <nav class="tabs" id="tabs" aria-label="功能切换">
         <button class="tab active" data-tab="qa">概念问答</button>
         <button class="tab" data-tab="card">速读卡</button>
         <button class="tab" data-tab="compare">横向对比</button>
         <button class="tab" data-tab="metadata">元数据</button>
       </nav>
 
-      <div id="error-bar" class="error-bar hidden"></div>
+      <div id="error-bar" class="error-bar hidden" role="alert"></div>
 
       <section class="panel active" id="panel-qa">
         <h2>概念问答</h2>
-        <p class="hint">每个事实性结论都会附带论文名、页码与可回看的片段 ID。</p>
+        <p class="hint">每个事实性结论都会附带论文名、页码与可回看的片段 ID（点击引用可查看证据）。</p>
         <textarea id="qa-query" rows="3" placeholder="例如：DPR 的训练数据是什么？"></textarea>
         <fieldset class="paper-filter">
           <legend>限定论文（可不选，默认全部）</legend>
@@ -88,6 +97,28 @@
       </section>
     </main>
   </div>
+
+  <div id="evidence-overlay" class="drawer-overlay hidden"></div>
+  <aside id="evidence-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 id="drawer-title" class="drawer-title">引用证据</h2>
+      <button type="button" id="drawer-close" class="drawer-close" aria-label="关闭证据抽屉">×</button>
+    </div>
+    <div class="drawer-body">
+      <dl class="drawer-meta">
+        <div><dt>论文</dt><dd id="drawer-paper">-</dd></div>
+        <div><dt>页码</dt><dd id="drawer-page">-</dd></div>
+        <div><dt>片段 ID</dt><dd id="drawer-chunk">-</dd></div>
+        <div><dt>检索分数</dt><dd id="drawer-score">-</dd></div>
+      </dl>
+      <p class="drawer-label">原文片段</p>
+      <p id="drawer-snippet" class="drawer-snippet"></p>
+      <div class="drawer-actions">
+        <button type="button" id="drawer-copy" class="primary copy-btn">复制引用</button>
+        <span id="drawer-copied" class="copy-hint hidden" role="status">已复制</span>
+      </div>
+    </div>
+  </aside>
 
   <script src="mock-data.js"></script>
   <script src="app.js"></script>

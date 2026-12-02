@@ -1618,3 +1618,46 @@ S --> C : content[text=JSON(result)]
 
 6. **质量与复用统一**：速读卡与对比表共用 `backend/retrieval/dimension.py` 的维度词表、完整句摘句与维度一致性校验，从机制上保证"论文 × 维度"双重一致、完整句输出、去截断/连字/空白与占位统一，避免两能力规则分叉。
 7. **交付完整、可验收**：`.gitignore` 仅忽略临时物并保留真实索引与 trace；提供可实际启动的 stdio MCP server 及脱敏调用记录；补齐 `prompts/`、`evidence/`、`docs/` 与 `README` 的真实数据与最终结论；端到端验证以 56/56、5 篇 / 83 页 / 243 chunks 为基线，全程不改 PDF、不联网、不提交 Key、不以演示数据覆盖真实索引。
+---
+
+# 4. 第三轮 UI 迭代设计（证据优先工作台）
+
+对应 `spec.md` 第 15 章 / A12，保持原生零构建前端与既有 REST 契约，不新增网络请求。
+
+## 4.1 health 扩展字段（A12-1）
+
+`GET /api/health`（`backend/api/handlers.py::handle_health`）在既有字段基础上增加：
+
+- `page_count`：`len({(chunk["paper_id"], chunk["page"]) for chunk in index.chunks})`，按论文+页码去重。
+- `trace_count`：`len(list(Path(config.paths.traces_dir).glob("*_trace.json")))`，读取失败回退 0。
+- `skills_count`：常量 2（两个项目级 Skill）。
+- `mcp_tool`：常量 `"query_paper_metadata"`（本地 MCP server 已实现）。
+
+真实环境口径：5 篇 / 83 页 / 243 chunks / trace_count≥3。
+
+## 4.2 响应附带 retrieval_hits（供证据索引，不新增请求）
+
+编排层 `Orchestrator._finalize` 在响应信封增加 `retrieval_hits`（成功/失败均带，默认 `[]`），使前端可据 `chunk_id` 关联检索分数；其余字段（`ok/data/error/trace_id`）不变，向后兼容。
+
+## 4.3 前端证据抽屉（A12-2）
+
+- **DOM**（`frontend/index.html`）：`#dashboard` 指标带；`#evidence-overlay` 遮罩 + `#evidence-drawer`（`role="dialog"`、`aria-modal="true"`、`aria-labelledby="drawer-title"`、`aria-hidden` 切换）；`#drawer-close`、`#drawer-copy`、`#drawer-copied`；元信息 `#drawer-paper/page/chunk/score` 与 `#drawer-snippet`。
+- **证据索引**（`frontend/app.js::buildEvidenceIndex`）：从响应的 `citations` / `evidence`（card） / `cells[].source`（compare）聚合，并用 `retrieval_hits` 建 `chunk_id -> score` 映射；存 `state.evidence`。
+- **引用按钮**：`citeBtn(c)` 用 `createElement('button')` + `textContent` 渲染「论文名 · 第N页 · chunk_id」，`click` 调 `openEvidence(c, btn)`。
+- **打开/关闭**：`openEvidence` 填充抽屉、显示遮罩/抽屉、`document.body.classList.add('drawer-open')`（CSS `overflow:hidden` 锁滚动）、聚焦关闭按钮；`closeEvidence` 隐藏并 `lastFocus.focus()` 回归焦点；支持关闭按钮、遮罩点击、`Escape`。
+- **复制**：`copyCurrentCitation` 生成 `${name}, p.${page}, ${chunk_id}`，优用 `navigator.clipboard.writeText`，失败回退 `textarea + execCommand`，显示「已复制」。
+- **安全**：全程 `textContent` / `createElement`，无 `innerHTML`。
+
+## 4.4 视觉令牌与布局（A12-3）
+
+- 颜色令牌：`--ink` 深蓝、`--accent/--accent-strong` 蓝、`--ok/--ok-bg` 青绿、`--warn-bg/--warn-ink` 琥珀；圆角统一 `--radius: 8px`；8px 间距体系。
+- 仪表盘：单条 `.dashboard` 网格（gap 1px 形成分隔线，非卡片堆叠）；桌面 6 列、移动端 2 列。
+- tabs：segmented（`.tabs` 背景容器 + `.tab.active` 白底）。
+- 对比表：`.table-scroll` 横向滚动；`thead th` sticky 顶部、`tbody th` sticky 左侧、行 hover；引用按钮 `.cite-btn` 浅青灰背景 + 下划线 + `:focus-visible` 焦点环。
+- 移动端：`.drawer` 底部弹出（`max-height:70vh`、顶部圆角）；表格横向滚动不使页面整体溢出；触控尺寸 `min-height` 40/28px。
+
+## 4.5 测试与追溯（A12-4）
+
+- `tests/test_api.py::test_health_fields`：断言 `page_count`、`trace_count≥3`、`skills_count=2`、`mcp_tool`、`chunk_count`。
+- `tests/test_frontend_contract.py`：静态读取 `index.html`/`app.js`，断言 `#dashboard` 与 6 个指标、抽屉 `role="dialog"/aria-modal/aria-labelledby`、`drawer-close/drawer-copy/evidence-overlay`、`openEvidence/closeEvidence/buildEvidenceIndex/copyCurrentCitation`、`Escape`、`drawer-open`、无 `.innerHTML`、复制格式 `, p.`。
+- 追溯：A12-1→4.1；A12-2→4.2/4.3；A12-3→4.4；A12-4→4.5。

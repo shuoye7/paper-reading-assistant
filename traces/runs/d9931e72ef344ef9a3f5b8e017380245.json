@@ -1,0 +1,432 @@
+{
+  "trace_id": "d9931e72ef344ef9a3f5b8e017380245",
+  "timestamp": "2026-12-02T12:58:50Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "rag"
+    ],
+    "mode": "",
+    "action": "card"
+  },
+  "intent": "card",
+  "capability": "card",
+  "skill": "paper-quick-read",
+  "retrieval_hits": [
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 4.8866,
+      "norm_score": 1.0,
+      "snippet": "...on various classiﬁcation tasks in the GLUE benchmarks [60, 61] after ﬁne-tuning [49, 8]. GPT-2 [50] later showed that a single, left-to-right, pre-trained language model could achieve strong performance across both discriminative and generative tasks. For further improvement, BART [32] and T5 [51,..."
+    },
+    {
+      "chunk_id": "rag:p3:c1",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 4.4207,
+      "norm_score": 0.9047,
+      "snippet": "put token for each document, before marginalizing, and repeating the process with the following output token, Formally, we deﬁne: pRAG-Token(y|x) ≈\nN∏ i ∑ z∈top-k(p(·|x)) pη(z|x)pθ(yi|x,z,y1:i−1) Finally, we note that RAG can be used for sequence classiﬁcation tasks by considering the target class..."
+    },
+    {
+      "chunk_id": "rag:p16:c0",
+      "paper_id": "rag",
+      "page": 16,
+      "score": 4.1713,
+      "norm_score": 0.8536,
+      "snippet": "...Rémi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, and Alexander M. Rush. Huggingface’s transformers: State-of-the-art natural language processing. ArXiv,..."
+    },
+    {
+      "chunk_id": "rag:p5:c2",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 4.1616,
+      "norm_score": 0.8516,
+      "snippet": "BART and one from RAG. They are then asked to pick one of four options—quuestion A is better, question B is better, both are good, or neither is good. 3.4 Fact Veriﬁcation\nFEVER [56] requires classifying whether a natural language claim is supported or refuted by Wikipedia, or whether there is not..."
+    },
+    {
+      "chunk_id": "rag:p5:c1",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 3.7282,
+      "norm_score": 0.7629,
+      "snippet": "annot be answered using Wikipedia alone. Here, RAG can rely on parametric knowledge to generate reasonable responses.\n3.3 Jeopardy Question Generation To evaluate RAG’s generation abilities in a non-QA setting, we study open-domain question generation. Rather than use questions from standard..."
+    },
+    {
+      "chunk_id": "rag:p1:c1",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 3.6029,
+      "norm_score": 0.7373,
+      "snippet": "...parametric seq2seq models and task-speciﬁc retrieve-and-extract architectures. For language generation tasks, we ﬁnd that RAG models generate more speciﬁc, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.\n1 Introduction\nPre-trained neural language models have..."
+    },
+    {
+      "chunk_id": "rag:p18:c1",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 3.5026,
+      "norm_score": 0.7168,
+      "snippet": "ch are consistent with common practice in Open-domain QA. For TriviaQA, this test dataset is the public TriviaQA Web Development split. Roberts et al. [52] used the TriviaQA ofﬁcial Wikipedia test set instead. Févry et al. [14] follow this convention in order to compare with Roberts et al. [52]..."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 3.0672,
+      "norm_score": 0.6277,
+      "snippet": "...Ethan Perez⋆, Aleksandra Piktus†, Fabio Petroni†, Vladimir Karpukhin†, Naman Goyal†, Heinrich Küttler†, Mike Lewis†, Wen-tau Yih†, Tim Rocktäschel†‡, Sebastian Riedel†‡, Douwe Kiela† †Facebook AI Research; ‡University College London; ⋆New York University; plewis@fb.com Abstract Large pre-trained..."
+    },
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 10.9396,
+      "norm_score": 1.0,
+      "snippet": "General-Purpose Architectures for NLP Prior work on general-purpose architectures for NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classiﬁcation tasks in the GLUE benchmarks [60, 61]..."
+    },
+    {
+      "chunk_id": "rag:p3:c1",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 8.6222,
+      "norm_score": 0.7882,
+      "snippet": "put token for each document, before marginalizing, and repeating the process with the following output token, Formally, we deﬁne: pRAG-Token(y|x) ≈\nN∏ i ∑ z∈top-k(p(·|x)) pη(z|x)pθ(yi|x,z,y1:i−1) Finally, we note that RAG can be used for sequence classiﬁcation tasks by considering the target class..."
+    },
+    {
+      "chunk_id": "rag:p3:c0",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 8.0648,
+      "norm_score": 0.7372,
+      "snippet": "...based on a context of the previous i− 1 tokens y1:i−1, the original input x and a retrieved passage z. To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways to produce..."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 7.2308,
+      "norm_score": 0.661,
+      "snippet": "The Divine Comedy (x) q Query Encoder q(x) MIPS pθ Generator pθ (Parametric) Marginalize This 14th century work is divided into 3 sections: \"Inferno\", \"Purgatorio\" & \"Paradiso\" (y) End-to-End Backprop through q and pθ Barack Obama was born in Hawaii.(x) Fact Veriﬁcation: Fact Query supports (y)..."
+    },
+    {
+      "chunk_id": "rag:p9:c1",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 5.2642,
+      "norm_score": 0.4812,
+      "snippet": "based Architectures Our document index can be seen as a large external memory for neural networks to attend to, analogous to memory networks [64, 55]. Concurrent work [14] learns to retrieve a trained embedding for each entity in the input, rather than to retrieve raw text as in our work. Other..."
+    },
+    {
+      "chunk_id": "rag:p2:c1",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 5.1191,
+      "norm_score": 0.4679,
+      "snippet": "or index of Wikipedia, accessed with a pre-trained neural retriever. We combine these components in a probabilistic model trained end-to-end (Fig. 1). The retriever (Dense Passage Retriever [26], henceforth DPR) provides latent documents conditioned on the input, and the seq2seq model (BART [32])..."
+    },
+    {
+      "chunk_id": "rag:p2:c2",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 4.9247,
+      "norm_score": 0.4502,
+      "snippet": "ng objectives on TriviaQA [24]. Despite these being extractive tasks, we ﬁnd that unconstrained generation outperforms previous extractive approaches. For knowledge-intensive generation, we experiment with MS-MARCO [1] and Jeopardy question generation, and we ﬁnd that our models generate responses..."
+    },
+    {
+      "chunk_id": "rag:p5:c3",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 4.8924,
+      "norm_score": 0.4472,
+      "snippet": "2-way (supports/refutes) task studied in Thorne and Vlachos [57]. In both cases we report label accuracy.\n4 Results\n4.1 Open-domain Question Answering Table 1 shows results for RAG along with state-of-the-art models. On all four open-domain QA tasks, RAG sets a new state of the art (only on the..."
+    },
+    {
+      "chunk_id": "rag:p4:c3",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 10.3689,
+      "norm_score": 1.0,
+      "snippet": "r k∈{5, 10} for training and set k for test time using dev data. We now discuss experimental details for each task.\n3.1 Open-domain Question Answering Open-domain question answering (QA) is an important real-world application and common testbed for knowledge-intensive tasks [20]. We treat questions..."
+    },
+    {
+      "chunk_id": "rag:p4:c2",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 8.3457,
+      "norm_score": 0.8049,
+      "snippet": "...MIPS index using FAISS [23] with a Hierarchical Navigable Small World approximation for fast retrieval [37]. During training, we retrieve the top k documents for each query. We consider k∈{5, 10} for training and set k for test time using dev data. We now discuss experimental details for each..."
+    },
+    {
+      "chunk_id": "rag:p18:c0",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 7.8808,
+      "norm_score": 0.76,
+      "snippet": "...are often available for a given question. These answer annotations are exploited by extractive models during training as typically all the answer annotations are used to ﬁnd matches within documents when preparing training data. For RAG, we also make use of multiple annotation examples for Natural..."
+    },
+    {
+      "chunk_id": "rag:p19:c0",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 7.3288,
+      "norm_score": 0.7068,
+      "snippet": "Table 7: Number of instances in the datasets used. *A hidden subset of this data is used for evaluation Task Train Development Test Natural Questions 79169 8758 3611 TriviaQA 78786 8838 11314 WebQuestions 3418 362 2033 CuratedTrec 635 134 635 Jeopardy Question Generation 97392 13714 26849\nMS-MARCO..."
+    },
+    {
+      "chunk_id": "rag:p5:c1",
+      "paper_id": "rag",
+      "page": 5,
+      "score": 5.3155,
+      "norm_score": 0.5126,
+      "snippet": "...a challenging knowledge-intensive generation task. We use the splits from SearchQA [10], with 100K train, 14K dev, and 27K test examples. As this is a new task, we train a BART model for comparison. Following [67], we evaluate using the SQuAD-tuned Q-BLEU-1 metric [42]. Q-BLEU is a variant of BLEU..."
+    },
+    {
+      "chunk_id": "rag:p8:c1",
+      "paper_id": "rag",
+      "page": 8,
+      "score": 4.6892,
+      "norm_score": 0.4522,
+      "snippet": "...Jeopardy QGen Gold 89.6% 90.0%\nBART 70.7% 32.4% RAG-Token 77.8% 46.8% RAG-Seq. 83.5% 53.8% Table 6: Ablations on the dev set. As FEVER is a classiﬁcation task, both RAG models are equivalent. Model NQ TQA WQ CT Jeopardy-QGen MSMarco FVR-3 FVR-2 Exact Match B-1 QB-1 R-L B-1 Label Accuracy..."
+    },
+    {
+      "chunk_id": "rag:p18:c1",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 4.4371,
+      "norm_score": 0.4279,
+      "snippet": "ch are consistent with common practice in Open-domain QA. For TriviaQA, this test dataset is the public TriviaQA Web Development split. Roberts et al. [52] used the TriviaQA ofﬁcial Wikipedia test set instead. Févry et al. [14] follow this convention in order to compare with Roberts et al. [52]..."
+    },
+    {
+      "chunk_id": "rag:p19:c1",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 3.7622,
+      "norm_score": 0.3628,
+      "snippet": "...when optimizing a retrieval component in order to improve performance on downstream tasks. I Number of instances per dataset The number of training, development and test datapoints in each of our datasets is shown in Table 7. 19"
+    },
+    {
+      "chunk_id": "rag:p2:c1",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 7.0398,
+      "norm_score": 1.0,
+      "snippet": "...by using pre-trained access mechanisms, the ability to access knowledge is present without additional training. Our results highlight the beneﬁts of combining parametric and non-parametric memory with generation for knowledge-intensive tasks—tasks that humans could not reasonably be expected to..."
+    },
+    {
+      "chunk_id": "rag:p2:c2",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 6.7627,
+      "norm_score": 0.9606,
+      "snippet": "ng objectives on TriviaQA [24]. Despite these being extractive tasks, we ﬁnd that unconstrained generation outperforms previous extractive approaches. For knowledge-intensive generation, we experiment with MS-MARCO [1] and Jeopardy question generation, and we ﬁnd that our models generate responses..."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 5.8322,
+      "norm_score": 0.8285,
+      "snippet": "...Abstract Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when ﬁne-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on..."
+    },
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 5.3975,
+      "norm_score": 0.7667,
+      "snippet": "...NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classiﬁcation tasks in the GLUE benchmarks [60, 61] after ﬁne-tuning [49, 8]. GPT-2 [50] later showed that a single, left-to-right,..."
+    },
+    {
+      "chunk_id": "rag:p17:c0",
+      "paper_id": "rag",
+      "page": 17,
+      "score": 4.2779,
+      "norm_score": 0.6077,
+      "snippet": "...QA we report test numbers using 15 retrieved documents for RAG-Token models. For RAG-Sequence models, we report test results using 50 retrieved documents, and we use the Thorough Decoding approach since answers are generally short. We use greedy decoding for QA as we did not ﬁnd beam search..."
+    },
+    {
+      "chunk_id": "rag:p19:c1",
+      "paper_id": "rag",
+      "page": 19,
+      "score": 4.0014,
+      "norm_score": 0.5684,
+      "snippet": "...parameters. The T5 model with the closest number of parameters to our models is T5-large (770M parameters), which achieves a score of 28.9 EM on Natural Questions [52], substantially below the 44.5 that RAG-Sequence achieves, indicating that hybrid parametric/nonparametric models require far fewer..."
+    },
+    {
+      "chunk_id": "rag:p3:c2",
+      "paper_id": "rag",
+      "page": 3,
+      "score": 3.4939,
+      "norm_score": 0.4963,
+      "snippet": "...pre-trained using a denoising objective and a variety of different noising functions. It has obtained state-of-the-art results on a diverse set of generation tasks and outperforms comparably-sized T5 models [32]. We refer to the BART generator parameters θ as the parametric memory henceforth.\n2.4..."
+    },
+    {
+      "chunk_id": "rag:p1:c1",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 3.248,
+      "norm_score": 0.4614,
+      "snippet": "d set the state of the art on three open domain QA tasks, outperforming parametric seq2seq models and task-speciﬁc retrieve-and-extract architectures. For language generation tasks, we ﬁnd that RAG models generate more speciﬁc, diverse and factual language than a state-of-the-art parametric-only..."
+    },
+    {
+      "chunk_id": "rag:p9:c2",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 8.6663,
+      "norm_score": 1.0,
+      "snippet": "rather than related training pairs. This said, RAG techniques may work well in these settings, and could represent promising future work.\n6 Discussion In this work, we presented hybrid generation models with access to parametric and non-parametric memory. We showed that our RAG models obtain state..."
+    },
+    {
+      "chunk_id": "rag:p9:c1",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 6.9514,
+      "norm_score": 0.8021,
+      "snippet": "based Architectures Our document index can be seen as a large external memory for neural networks to attend to, analogous to memory networks [64, 55]. Concurrent work [14] learns to retrieve a trained embedding for each entity in the input, rather than to retrieve raw text as in our work. Other..."
+    },
+    {
+      "chunk_id": "rag:p18:c1",
+      "paper_id": "rag",
+      "page": 18,
+      "score": 4.9343,
+      "norm_score": 0.5694,
+      "snippet": "...The FEVER task traditionally has two sub-tasks. The ﬁrst is to classify the claim as either \"Supported\", \"Refuted\" or \"Not Enough Info\", which is the task we explore in the main paper. FEVER’s other sub-task involves extracting sentences from Wikipedia as evidence supporting the classiﬁcation..."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 3.8288,
+      "norm_score": 0.4418,
+      "snippet": "...factual knowledge in their parameters, and achieve state-of-the-art results when ﬁne-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-speciﬁc architectures...."
+    },
+    {
+      "chunk_id": "rag:p7:c1",
+      "paper_id": "rag",
+      "page": 7,
+      "score": 3.5311,
+      "norm_score": 0.4074,
+      "snippet": "...Question Gener -ation Washington BART ?This state has the largest number of counties in the U.S. RAG-T It’s the only U.S. state named for a U.S. president RAG-S It’s the state where you’ll ﬁnd Mount Rainier National Park The Divine Comedy BART *This epic poem by Dante is divided into 3 parts: the..."
+    },
+    {
+      "chunk_id": "rag:p9:c0",
+      "paper_id": "rag",
+      "page": 9,
+      "score": 3.1447,
+      "norm_score": 0.3629,
+      "snippet": "General-Purpose Architectures for NLP Prior work on general-purpose architectures for NLP tasks has shown great success without the use of retrieval. A single, pre-trained language model has been shown to achieve strong performance on various classiﬁcation tasks in the GLUE benchmarks [60, 61]..."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 2.998,
+      "norm_score": 0.3459,
+      "snippet": "The Divine Comedy (x) q Query Encoder q(x) MIPS pθ Generator pθ (Parametric) Marginalize This 14th century work is divided into 3 sections: \"Inferno\", \"Purgatorio\" & \"Paradiso\" (y) End-to-End Backprop through q and pθ Barack Obama was born in Hawaii.(x) Fact Veriﬁcation: Fact Query supports (y)..."
+    },
+    {
+      "chunk_id": "rag:p4:c3",
+      "paper_id": "rag",
+      "page": 4,
+      "score": 2.8605,
+      "norm_score": 0.3301,
+      "snippet": "...knowledge. We also compare to “Closed-Book QA” approaches [52], which, like RAG, generate answers, but which do not exploit retrieval, instead relying purely on parametric knowledge. We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24]. WebQuestions..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 5,
+      "chunk_id": "rag:p5:c1",
+      "snippet": "3.3 Jeopardy Question Generation To evaluate RAG’s generation abilities in a non-QA setting, we study open-domain question generation."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 9,
+      "chunk_id": "rag:p9:c0",
+      "snippet": "For further improvement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative and generative tasks."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 4,
+      "chunk_id": "rag:p4:c2",
+      "snippet": "We consider k∈{5, 10} for training and set k for test time using dev data."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 2,
+      "chunk_id": "rag:p2:c1",
+      "snippet": "Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24]."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 9,
+      "chunk_id": "rag:p9:c2",
+      "snippet": "This said, RAG techniques may work well in these settings, and could represent promising future work."
+    }
+  ],
+  "output": {
+    "paper_id": "rag",
+    "research_question": "3.3 Jeopardy Question Generation To evaluate RAG’s generation abilities in a non-QA setting, we study open-domain question generation.",
+    "method": "For further improvement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative and generative tasks.",
+    "data": "We consider k∈{5, 10} for training and set k for test time using dev data.",
+    "main_findings": "Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24].",
+    "limitations": "This said, RAG techniques may work well in these settings, and could represent promising future work.",
+    "evidence": {
+      "research_question": [
+        {
+          "paper_id": "rag",
+          "paper_name": "RAG",
+          "page": 5,
+          "chunk_id": "rag:p5:c1",
+          "snippet": "3.3 Jeopardy Question Generation To evaluate RAG’s generation abilities in a non-QA setting, we study open-domain question generation."
+        }
+      ],
+      "method": [
+        {
+          "paper_id": "rag",
+          "paper_name": "RAG",
+          "page": 9,
+          "chunk_id": "rag:p9:c0",
+          "snippet": "For further improvement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder model that leverages bi-directional attention to achieve stronger performance on discriminative and generative tasks."
+        }
+      ],
+      "data": [
+        {
+          "paper_id": "rag",
+          "paper_name": "RAG",
+          "page": 4,
+          "chunk_id": "rag:p4:c2",
+          "snippet": "We consider k∈{5, 10} for training and set k for test time using dev data."
+        }
+      ],
+      "main_findings": [
+        {
+          "paper_id": "rag",
+          "paper_name": "RAG",
+          "page": 2,
+          "chunk_id": "rag:p2:c1",
+          "snippet": "Our RAG models achieve state-of-the-art results on open Natural Questions [29], WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24]."
+        }
+      ],
+      "limitations": [
+        {
+          "paper_id": "rag",
+          "paper_name": "RAG",
+          "page": 9,
+          "chunk_id": "rag:p9:c2",
+          "snippet": "This said, RAG techniques may work well in these settings, and could represent promising future work."
+        }
+      ]
+    }
+  },
+  "termination_reason": "success",
+  "duration_ms": 24,
+  "error": null
+}

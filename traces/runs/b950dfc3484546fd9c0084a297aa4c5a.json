@@ -1,0 +1,133 @@
+{
+  "trace_id": "b950dfc3484546fd9c0084a297aa4c5a",
+  "timestamp": "2026-12-02T12:04:02Z",
+  "input": {
+    "query": "What dataset does DPR use for training?",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "qa"
+  },
+  "intent": "qa",
+  "capability": "qa",
+  "skill": null,
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 7.2365,
+      "norm_score": 1.0,
+      "snippet": "ngle REALMNews (Guu et al., 2020) 40.4 - 40.7 42.9 Single\nBM25 32.6 52.4 29.9 24.9 38.1\nDPR 41.5 56.8 34.6 25.9 29.8\nBM25+DPR 39.0 57.0 35.2 28.0 36.7 Multi DPR 41.5 56.8 42.4 49.4 24.1 BM25+DPR 38.8 57.9 41.1 50.6 35.8 Table 4: End-to-end QA (Exact Match) Accuracy. The ﬁrst block of results are..."
+    },
+    {
+      "chunk_id": "dpr:p8:c2",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 6.8322,
+      "norm_score": 0.9441,
+      "snippet": "eval model using pairs of questions and answers. The additional pretraining tasks are likely more useful only when the target training sets are small. Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the..."
+    },
+    {
+      "chunk_id": "dpr:p7:c2",
+      "paper_id": "dpr",
+      "page": 7,
+      "score": 6.6509,
+      "norm_score": 0.9191,
+      "snippet": "...the i-th passage as Pstart,i(s) ×Pend,i(t), and a passage selection score of the i-th passage as Pselected(i). During training, we sample one positive and ˜m− 1 negative passages from the top 100 passages returned by the retrieval system (BM25 or DPR) for each question. ˜m is a hyper-parameter and..."
+    },
+    {
+      "chunk_id": "dpr:p5:c0",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 6.5005,
+      "norm_score": 0.8983,
+      "snippet": "Training Retriever Top-20 Top-100 NQ TriviaQA WQ TREC SQuAD NQ TriviaQA WQ TREC SQuAD None BM25 59.1 66.9 55.0 70.9 68.8 73.7 76.7 71.1 84.1 80.0 Single DPR 78.4 79.4 73.2 79.8 63.2 85.4 85.0 81.4 89.1 77.2 BM25 + DPR 76.6 79.8 71.0 85.2 71.5 83.8 84.5 80.5 92.7 81.3 Multi DPR 79.4 78.8 75.0 89.1..."
+    },
+    {
+      "chunk_id": "dpr:p4:c1",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 6.253,
+      "norm_score": 0.8641,
+      "snippet": "...with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each dataset and refer readers to..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 6.1907,
+      "norm_score": 0.8555,
+      "snippet": "ose to retrieve relevant passages iteratively using reformulated question vectors. As an alternative approach that skips passage retrieval, Seo et al. (2019) propose to encode candidate answer phrases as vectors and directly retrieve the answers to the input questions efﬁciently. Using additional..."
+    },
+    {
+      "chunk_id": "dpr:p12:c0",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 6.0855,
+      "norm_score": 0.8409,
+      "snippet": "A Distant Supervision When training our ﬁnal DPR model using Natural Questions, we use the passages in our collection that best match the gold context as the positive passages. As some QA datasets contain only the question and answer pairs, it is thus interesting to see when using the passages that..."
+    },
+    {
+      "chunk_id": "dpr:p4:c2",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 5.7915,
+      "norm_score": 0.8003,
+      "snippet": "...Wikipedia paragraph, and asked to write questions that could be answered from the given text. Although SQuAD has been used previously for open-domain QA research, it is not ideal because many questions lack context in absence of the provided paragraph. We still include it in our experiments for..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 8,
+      "chunk_id": "dpr:p8:c1",
+      "snippet": "Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets (all except SQuAD)."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 5,
+      "chunk_id": "dpr:p5:c0",
+      "snippet": "Single and Multi denote that our Dense Passage Retriever (DPR) was trained using individial or combined training datasets (all the datasets excluding SQuAD)."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 5,
+      "chunk_id": "dpr:p5:c0",
+      "snippet": "To this end, we train a multidataset encoder by combining training data from all datasets excluding SQuAD.8 In addition to DPR, we also present the results of BM25, the traditional retrieval method9 and BM25+DPR, using a linear combination of their scores as the new ranking function."
+    }
+  ],
+  "output": {
+    "answer": "根据《DPR》第 8 页：Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets (all except SQuAD). [dpr:p8:c1]\n根据《DPR》第 5 页：Single and Multi denote that our Dense Passage Retriever (DPR) was trained using individial or combined training datasets (all the datasets excluding SQuAD). [dpr:p5:c0]\n根据《DPR》第 5 页：To this end, we train a multidataset encoder by combining training data from all datasets excluding SQuAD.8 In addition to DPR, we also present the results of BM25, the traditional retrieval method9 and BM25+DPR, using a linear combination of their scores as the new ranking function. [dpr:p5:c0]",
+    "citations": [
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 8,
+        "chunk_id": "dpr:p8:c1",
+        "snippet": "Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets (all except SQuAD)."
+      },
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 5,
+        "chunk_id": "dpr:p5:c0",
+        "snippet": "Single and Multi denote that our Dense Passage Retriever (DPR) was trained using individial or combined training datasets (all the datasets excluding SQuAD)."
+      },
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 5,
+        "chunk_id": "dpr:p5:c0",
+        "snippet": "To this end, we train a multidataset encoder by combining training data from all datasets excluding SQuAD.8 In addition to DPR, we also present the results of BM25, the traditional retrieval method9 and BM25+DPR, using a linear combination of their scores as the new ranking function."
+      }
+    ]
+  },
+  "termination_reason": "success",
+  "duration_ms": 1,
+  "error": null
+}

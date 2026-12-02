@@ -99,11 +99,13 @@ class Orchestrator:
 
     def _finalize(self, trace_ctx, result: CapabilityResult) -> dict:
         record = self.tracer.finish(trace_ctx, result, result.termination_reason)
+        retrieval_hits = result.retrieval_hits or []
         if result.ok:
             return {
                 "ok": True,
                 "data": result.output,
                 "error": None,
+                "retrieval_hits": retrieval_hits,
                 "trace_id": record.trace_id,
             }
         error = result.error or {"code": E_INTERNAL, "message": "处理失败"}
@@ -111,5 +113,6 @@ class Orchestrator:
             "ok": False,
             "data": None,
             "error": error,
+            "retrieval_hits": retrieval_hits,
             "trace_id": record.trace_id,
         }

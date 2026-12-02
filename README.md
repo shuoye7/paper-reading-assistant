@@ -169,10 +169,16 @@ cp config.example.json config.json
 - 完整句优先、丢弃句首截断残句（如 `ectors.`、`been used as…`）、修复 `ﬁ/ﬂ` 连字、过滤图表数字噪声；
 - 每个字段/单元格的 `chunk_id` 与页码一致；无可靠依据时速读卡写「未在检索片段中找到可靠依据」、对比留空「未找到依据」，不跨篇/跨字段借用。
 
+## 界面：证据优先的文献研究工作台（第三轮 UI）
+
+- **首屏仪表盘**：主内容区顶部一条横向指标带展示 论文数 / 总页数 / Chunks / 真实 Trace / 运行模式 / MCP 元数据工具，数据来自 `GET /api/health`（`paper_count`、`page_count`、`chunk_count`、`trace_count`、`skills_count`、`mcp_tool`、`mode`）；加载中显示占位、失败显示 `--`，不写死数值。移动端为 2 列。
+- **可交互引用证据抽屉**：问答 citation、速读卡字段 evidence、对比表 `cell.source` 都是可点击引用按钮（「论文名 · 第N页 · chunk_id」）。点击从右侧打开证据抽屉，显示论文名/ID、页码、chunk_id、完整 snippet、检索分数，并提供「复制引用」（格式如 `DPR, p.5, dpr:p5:c0`）。支持关闭按钮 / 点击遮罩 / Esc 关闭，打开时锁定 body 滚动，关闭后焦点回到触发按钮；桌面约 400px，移动端为底部抽屉。使用 `role="dialog"`、`aria-modal`、`aria-labelledby`，全部 `textContent` 渲染（无 `innerHTML`）。
+- **视觉**：原生零构建，深蓝正文 + 蓝色主操作 + 青绿（引用可用）+ 琥珀（提示/降级）；圆角 ≤ 8px、8px 间距；segmented 标签页；对比表 sticky 表头/首列与行 hover；移动端不整体溢出。
+
 ## 测试与验收命令
 
 ```bash
-# 全量单元测试（70 项）
+# 全量单元测试（78 项）
 python -m unittest discover -s tests -v
 
 # 构建真实索引（5 篇 / 83 页 / 243 chunks）
@@ -198,9 +204,12 @@ python scripts/check_mcp.py
 | `evidence/card-desktop.png` | A3 速读卡 | 单篇五字段速读卡与证据页码 |
 | `evidence/compare-desktop.png` | A4 横向对比 | 2–5 篇逐格对比表，每格带来源 |
 | `evidence/metadata-desktop.png` | A5 元数据 | 本地目录查询标题/作者/年份/出版物 |
+| `evidence/evidence-drawer-desktop.png` | A12-2 证据抽屉 | 引用证据抽屉：论文名/页码/chunk_id/snippet/检索分数与复制引用 |
 | `evidence/mobile-initial.png` | A9 响应式布局 | 移动端堆叠布局 |
 | `evidence/screenshots/codearts-final-summary.png` | A8 过程证据 | CodeArts 会话最终验收汇总 |
 | `evidence/screenshots/codearts-fix-session.png` | A8 过程证据 | 验收修复过程记录 |
+| `evidence/screenshots/codearts-ui-iteration.png` | A8 过程证据 | 第三轮 UI 迭代 CodeArts 对话与产物记录 |
+| `evidence/video/course-project-demo.mp4` | 结课项目演示 | 完整功能流程与最终界面演示视频；GitHub 发布附件同步提供 |
 
 ### 桌面端首屏
 ![桌面端首屏](evidence/desktop-initial.png)
@@ -217,6 +226,9 @@ python scripts/check_mcp.py
 ### 元数据
 ![元数据](evidence/metadata-desktop.png)
 
+### 引用证据抽屉
+![引用证据抽屉](evidence/evidence-drawer-desktop.png)
+
 ### 移动端首屏
 ![移动端首屏](evidence/mobile-initial.png)
 
@@ -225,6 +237,13 @@ python scripts/check_mcp.py
 
 ### CodeArts 验收修复过程
 ![CodeArts 验收修复过程](evidence/screenshots/codearts-fix-session.png)
+
+### CodeArts 第三轮 UI 迭代
+![CodeArts 第三轮 UI 迭代](evidence/screenshots/codearts-ui-iteration.png)
+
+### 结课项目演示视频
+- GitHub 发布附件：[播放或下载结课项目演示视频](https://github.com/shuoye7/paper-reading-assistant/releases/download/v1.0-course-demo/course-project-demo.mp4)
+- 仓库内视频文件：[course-project-demo.mp4](evidence/video/course-project-demo.mp4)
 
 ## 目录说明
 
@@ -245,7 +264,7 @@ paper-reading-assistant/
 ├── traces/                  # 三条验收 trace + runs/
 ├── frontend/                # 原生 index.html / styles.css / app.js / mock-data.js
 ├── skills/                  # paper-quick-read / paper-compare 两个 Skill
-├── tests/                   # unittest 用例（70 项）与 fixtures
+├── tests/                   # unittest 用例（78 项）与 fixtures
 ├── scripts/                 # build_index.py / generate_traces.py / check_mcp.py
 ├── prompts/                 # 开发提示词摘要（spec-sdd / coding / acceptance-fix）
 ├── evidence/                # 证据（codearts-usage.md、mcp-call.json）

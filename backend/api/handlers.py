@@ -64,12 +64,30 @@ def _ok(data, trace_id: str | None = None) -> dict:
 
 
 def handle_health(state) -> tuple[int, dict]:
+    from pathlib import Path
+
     index = state.index
+    page_keys = set()
+    for chunk in index.chunks:
+        page_keys.add((chunk.get("paper_id"), chunk.get("page")))
+    page_count = len(page_keys)
+
+    trace_count = 0
+    try:
+        trace_dir = Path(state.config.paths.traces_dir)
+        trace_count = len(list(trace_dir.glob("*_trace.json")))
+    except OSError:
+        trace_count = 0
+
     data = {
         "status": "ok",
         "index_loaded": bool(index.chunks),
         "paper_count": len(index.papers),
+        "page_count": page_count,
         "chunk_count": len(index.chunks),
+        "trace_count": trace_count,
+        "skills_count": 2,
+        "mcp_tool": "query_paper_metadata",
         "mode": state.config.mode,
     }
     return 200, _ok(data)

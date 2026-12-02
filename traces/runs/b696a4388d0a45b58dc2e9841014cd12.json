@@ -1,0 +1,432 @@
+{
+  "trace_id": "b696a4388d0a45b58dc2e9841014cd12",
+  "timestamp": "2026-12-02T12:05:27Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "fid"
+    ],
+    "mode": "",
+    "action": "card"
+  },
+  "intent": "card",
+  "capability": "card",
+  "skill": "paper-quick-read",
+  "retrieval_hits": [
+    {
+      "chunk_id": "fid:p2:c1",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 5.7368,
+      "norm_score": 1.0,
+      "snippet": "...models are good at combining evidence from multiple passages, compared to extractive ones.\n2 Related work Open domain question answering is the task of answering general domain questions, in which the evidence is not given as input to the system. While being a longstanding problem in natural..."
+    },
+    {
+      "chunk_id": "fid:p5:c2",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.3985,
+      "norm_score": 0.7667,
+      "snippet": "...pre-training. arXiv preprint arXiv:2002.08909. Zhengbao Jiang, Frank F Xu, Jun Araki, and Graham Neubig. 2019. How can we know what language models know? arXiv preprint arXiv:1911.12543. Mandar Joshi, Eunsol Choi, Daniel S. Weld, and Luke Zettlemoyer. 2017. Triviaqa: A large scale distantly..."
+    },
+    {
+      "chunk_id": "fid:p1:c2",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 4.374,
+      "norm_score": 0.7624,
+      "snippet": "...performance keeps improving when retrieving up to one hundred passages. support documents, before extracting the answer from these documents. Different retrieval techniques have been considered, either using sparse representations based on TF/IDF or using dense embeddings (Guu et al., 2020;..."
+    },
+    {
+      "chunk_id": "fid:p6:c0",
+      "paper_id": "fid",
+      "page": 6,
+      "score": 3.5016,
+      "norm_score": 0.6104,
+      "snippet": "...Chris Dyer, Karl Moritz Hermann, G´abor Melis, and Edward Grefenstette. 2018. The NarrativeQA reading comprehension challenge. TACL. Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redﬁeld, Michael Collins, Ankur Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Matthew Kelcey, Jacob Devlin,..."
+    },
+    {
+      "chunk_id": "fid:p6:c1",
+      "paper_id": "fid",
+      "page": 6,
+      "score": 3.3662,
+      "norm_score": 0.5868,
+      "snippet": "EM approach for weakly supervised question answering. In Proc. EMNLP-IJCNLP. Sewon Min, Danqi Chen, Luke Zettlemoyer, and Hannaneh Hajishirzi. 2019b. Knowledge guided text retrieval and reading for open domain question answering. arXiv preprint arXiv:1911.03868. Sewon Min, Julian Michael, Hannaneh..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 3.2294,
+      "norm_score": 0.5629,
+      "snippet": "tional resources: we can reach 46.0 EM on NaturalQuestions, using 147 GPU hours, compared to 425 GPU hours when training on 100 passages.\n5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 1.0605,
+      "norm_score": 0.1849,
+      "snippet": "Question + Passage 1encoder Question + Passage 2encoder Question + Passage Nencoder decoder Answerconcat … … … … Figure 2: Architecture of the Fusion-in-Decoder method. representations. Then, a sequence-to-sequence model generates the answer, taking as input the retrieved passages in addition to..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 1.0238,
+      "norm_score": 0.1785,
+      "snippet": "5 or BART (Raffel et al., 2019; Lewis et al., 2019). The model takes as input the question, as well as the support passages, and generates the answer. More precisely, each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the..."
+    },
+    {
+      "chunk_id": "fid:p1:c1",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 7.1101,
+      "norm_score": 1.0,
+      "snippet": "idence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.\n1 Introduction Recently, several works have shown that factual information can be extracted from large scale language models trained on vast quantities of data..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 6.5066,
+      "norm_score": 0.9151,
+      "snippet": "Question + Passage 1encoder Question + Passage 2encoder Question + Passage Nencoder decoder Answerconcat … … … … Figure 2: Architecture of the Fusion-in-Decoder method. representations. Then, a sequence-to-sequence model generates the answer, taking as input the retrieved passages in addition to..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 5.6386,
+      "norm_score": 0.793,
+      "snippet": "e ﬁne-tune the models on each dataset independently, using Adam (Kingma and Ba, 2014) with a constant learning rate of 10−4 and a dropout rate of 10%. We train the model for 10k gradient steps, with a batch size of 64, using 64 Tesla V100 32Gb. We evaluate models every 500 steps and select the best..."
+    },
+    {
+      "chunk_id": "fid:p2:c2",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 4.6756,
+      "norm_score": 0.6576,
+      "snippet": "...multiple works show that retrieval systems entirely based on dense representation and approximate nearest neighbors were competitive with traditional approaches. Such models can be trained using weak supervision in the form of question-answer pairs (Karpukhin et al., 2020), or pretrained using a..."
+    },
+    {
+      "chunk_id": "fid:p4:c2",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 4.6489,
+      "norm_score": 0.6538,
+      "snippet": "ed book T5 model obtains 36.6% accuracy with 11B parameters, while our approach obtains 44.1% with 770M parameters plus Wikipedia with BM25 retrieval. Both methods use roughly the same amount of memory to store information, indicating that text based explicit memories are competitive for knowledge..."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 4.5765,
+      "norm_score": 0.6437,
+      "snippet": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering Gautier Izacard1,2,3 Edouard Grave1\n1 Facebook AI Research, Paris\n2 ENS, PSL University, Paris\n3 Inria, Paris\ngizacard|egrave@fb.com Abstract Generative models for open domain question answering have proven to be..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 4.5324,
+      "norm_score": 0.6375,
+      "snippet": "5 or BART (Raffel et al., 2019; Lewis et al., 2019). The model takes as input the question, as well as the support passages, and generates the answer. More precisely, each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.324,
+      "norm_score": 0.6081,
+      "snippet": "tional resources: we can reach 46.0 EM on NaturalQuestions, using 147 GPU hours, compared to 425 GPU hours when training on 100 passages.\n5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with..."
+    },
+    {
+      "chunk_id": "fid:p5:c0",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 5.5289,
+      "norm_score": 1.0,
+      "snippet": "NaturalQuestions TriviaQA Training Passages w/o ﬁnetuning w/ ﬁnetuning w/o ﬁnetuning w/ ﬁnetuning 5 37.8 45.0 58.1 64.2 10 42.3 45.3 61.1 63.6 25 45.3 46.0 63.2 64.2 50 45.7 46.0 64.2 64.3 100 46.5 - 64.7 Table 2: Performance depending on the number of passages used during training. Exact Match..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 5.4716,
+      "norm_score": 0.9896,
+      "snippet": "e ﬁne-tune the models on each dataset independently, using Adam (Kingma and Ba, 2014) with a constant learning rate of 10−4 and a dropout rate of 10%. We train the model for 10k gradient steps, with a batch size of 64, using 64 Tesla V100 32Gb. We evaluate models every 500 steps and select the best..."
+    },
+    {
+      "chunk_id": "fid:p1:c1",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 4.1418,
+      "norm_score": 0.7491,
+      "snippet": "...have shown that factual information can be extracted from large scale language models trained on vast quantities of data (Radford et al., 2019; Petroni et al., 2019; Jiang et al., 2019; Talmor et al., 2019). Building on that observation and the advances in pretraining of natural language processing..."
+    },
+    {
+      "chunk_id": "fid:p4:c0",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 3.6571,
+      "norm_score": 0.6614,
+      "snippet": "...TriviaQA is used for open-domain question answering. • SQuAD v1.1 (Rajpurkar et al., 2016) is a reading comprehension dataset. Given a paragraph extracted from Wikipedia, annotators were asked to write questions, for which the answer is a span from the corresponding paragraph. Following Lee et al...."
+    },
+    {
+      "chunk_id": "fid:p3:c1",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 3.4161,
+      "norm_score": 0.6179,
+      "snippet": "...51.4 67.6 80.1 56.7 63.2 Table 1: Comparison to state-of-the-art. On TriviaQA, we report results on the open domain test set (left), and on the hidden test set (right), competitions.codalab.org/competitions/17208#results). Retrieval. For the retrieval of support passages, we consider two methods:..."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 3.064,
+      "norm_score": 0.5542,
+      "snippet": "...potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 2.8518,
+      "norm_score": 0.5158,
+      "snippet": "...question. While conceptually simple, this method sets new state-ofthe-art results on the TriviaQA and NaturalQuestions benchmarks. In particular, we show that the performance of our method signiﬁcantly improves when the number of retrieved passages increases. We believe that this is evidence that..."
+    },
+    {
+      "chunk_id": "fid:p6:c0",
+      "paper_id": "fid",
+      "page": 6,
+      "score": 2.312,
+      "norm_score": 0.4182,
+      "snippet": "...Redﬁeld, Michael Collins, Ankur Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Matthew Kelcey, Jacob Devlin, Kenton Lee, Kristina N. Toutanova, Llion Jones, Ming-Wei Chang, Andrew Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov. 2019. Natural Questions: a benchmark for question answering..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.2364,
+      "norm_score": 1.0,
+      "snippet": "...can reach 46.0 EM on NaturalQuestions, using 147 GPU hours, compared to 425 GPU hours when training on 100 passages.\n5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model...."
+    },
+    {
+      "chunk_id": "fid:p5:c0",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 3.7985,
+      "norm_score": 0.8966,
+      "snippet": "...of retrieved passages. In particular, we observe that increasing the number of passages from 10 to 100 leads to 6% improvement on TriviaQA and 3.5% improvement on NaturalQuestions. On the other hand, the performance of most extractive models seems to peak around 10 to 20 passages (Wang et al.,..."
+    },
+    {
+      "chunk_id": "fid:p2:c1",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 3.7681,
+      "norm_score": 0.8895,
+      "snippet": "...scores. Passage retrieval is an important step in open domain question answering, and is an active area of research to improve QA systems. Initially, sparse representations based on TF/IDF were used to retrieve support documents (Chen et al., 2017). Lee et al. (2018) introduced a supervised..."
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 3.077,
+      "norm_score": 0.7263,
+      "snippet": "...and testing, we retrieve 100 passages (unless said otherwise), and truncate them to 250 word pieces. Following the results of Karpukhin et al. (2020), passages are retrieved with DPR for NQ and TriviaQA, and with BM25 for SQuAD. We generate answers by using greedy decoding. Comparison to..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 1.2882,
+      "norm_score": 0.3041,
+      "snippet": "...the retrieved passages in addition to the question. While conceptually simple, this method sets new state-ofthe-art results on the TriviaQA and NaturalQuestions benchmarks. In particular, we show that the performance of our method signiﬁcantly improves when the number of retrieved passages..."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 1.1582,
+      "norm_score": 0.2734,
+      "snippet": "...much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of..."
+    },
+    {
+      "chunk_id": "fid:p3:c1",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 1.1438,
+      "norm_score": 0.27,
+      "snippet": "...Fusion-in-Decoder (large) 51.4 67.6 80.1 56.7 63.2 Table 1: Comparison to state-of-the-art. On TriviaQA, we report results on the open domain test set (left), and on the hidden test set (right), competitions.codalab.org/competitions/17208#results). Retrieval. For the retrieval of support passages,..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 0.9547,
+      "norm_score": 0.2254,
+      "snippet": "5 or BART (Raffel et al., 2019; Lewis et al., 2019). The model takes as input the question, as well as the support passages, and generates the answer. More precisely, each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the..."
+    },
+    {
+      "chunk_id": "fid:p1:c2",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 5.8499,
+      "norm_score": 1.0,
+      "snippet": "...2018; Devlin et al., 2019), and predict a span as answer. Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a). In this paper,..."
+    },
+    {
+      "chunk_id": "fid:p5:c1",
+      "paper_id": "fid",
+      "page": 5,
+      "score": 4.6782,
+      "norm_score": 0.7997,
+      "snippet": "...this approach is competitive with existing methods, and that it scales well with the number of retrieved passages. In future work, we plan to make this model more efﬁcient, in particular when scaling to large number of support passages. We also plan to integrate the retrieval in our model, and to..."
+    },
+    {
+      "chunk_id": "fid:p1:c1",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 3.8247,
+      "norm_score": 0.6538,
+      "snippet": "idence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.\n1 Introduction Recently, several works have shown that factual information can be extracted from large scale language models trained on vast quantities of data..."
+    },
+    {
+      "chunk_id": "fid:p2:c1",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 3.7978,
+      "norm_score": 0.6492,
+      "snippet": "...that generative models are good at combining evidence from multiple passages, compared to extractive ones.\n2 Related work Open domain question answering is the task of answering general domain questions, in which the evidence is not given as input to the system. While being a longstanding problem..."
+    },
+    {
+      "chunk_id": "fid:p2:c2",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 2.9795,
+      "norm_score": 0.5093,
+      "snippet": "...information such as the Wikipedia or Wikidata graphs (Min et al., 2019b; Asai et al., 2020). Recently, multiple works show that retrieval systems entirely based on dense representation and approximate nearest neighbors were competitive with traditional approaches. Such models can be trained using..."
+    },
+    {
+      "chunk_id": "fid:p3:c2",
+      "paper_id": "fid",
+      "page": 3,
+      "score": 2.1423,
+      "norm_score": 0.3662,
+      "snippet": "...of the resulting representations of all the retrieved passages. The model thus performs evidence fusion in the decoder only, and we refer to it as Fusion-in-Decoder. By processing passages independently in the encoder, but jointly in the decoder, this method differs from Min et al. (2020) and Lewis..."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 1.9908,
+      "norm_score": 0.3403,
+      "snippet": "...that generative models are good at combining evidence from multiple passages, compared to extractive ones.\n2 Related work"
+    },
+    {
+      "chunk_id": "fid:p4:c1",
+      "paper_id": "fid",
+      "page": 4,
+      "score": 1.3887,
+      "norm_score": 0.2374,
+      "snippet": "...for open domain question answering. We observe that while conceptually simple, this method outperforms existing work on the NaturalQuestion and TriviaQA benchmarks. In particular, generative models seem to perform well when evidence from multiple passages need to be aggregated, compared to..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 6,
+      "chunk_id": "fid:p6:c1",
+      "snippet": "CoQA: A conversational question answering challenge."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c1",
+      "snippet": "Retrieval based approaches were previously considered in the context of open domain question answering with extractive models (Chen et al., 2017)."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 5,
+      "chunk_id": "fid:p5:c0",
+      "snippet": "In Table 2, we report the performance obtained by training with different numbers of passages, while testing with 100 passages."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 5,
+      "chunk_id": "fid:p5:c1",
+      "snippet": "5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model."
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c2",
+      "snippet": "Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a)."
+    }
+  ],
+  "output": {
+    "paper_id": "fid",
+    "research_question": "CoQA: A conversational question answering challenge.",
+    "method": "Retrieval based approaches were previously considered in the context of open domain question answering with extractive models (Chen et al., 2017).",
+    "data": "In Table 2, we report the performance obtained by training with different numbers of passages, while testing with 100 passages.",
+    "main_findings": "5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model.",
+    "limitations": "Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a).",
+    "evidence": {
+      "research_question": [
+        {
+          "paper_id": "fid",
+          "paper_name": "FiD",
+          "page": 6,
+          "chunk_id": "fid:p6:c1",
+          "snippet": "CoQA: A conversational question answering challenge."
+        }
+      ],
+      "method": [
+        {
+          "paper_id": "fid",
+          "paper_name": "FiD",
+          "page": 1,
+          "chunk_id": "fid:p1:c1",
+          "snippet": "Retrieval based approaches were previously considered in the context of open domain question answering with extractive models (Chen et al., 2017)."
+        }
+      ],
+      "data": [
+        {
+          "paper_id": "fid",
+          "paper_name": "FiD",
+          "page": 5,
+          "chunk_id": "fid:p5:c0",
+          "snippet": "In Table 2, we report the performance obtained by training with different numbers of passages, while testing with 100 passages."
+        }
+      ],
+      "main_findings": [
+        {
+          "paper_id": "fid",
+          "paper_name": "FiD",
+          "page": 5,
+          "chunk_id": "fid:p5:c1",
+          "snippet": "5 Conclusion In this paper, we study a simple approach to open domain question answering, which relies on retrieving support passages before processing them with a generative model."
+        }
+      ],
+      "limitations": [
+        {
+          "paper_id": "fid",
+          "paper_name": "FiD",
+          "page": 1,
+          "chunk_id": "fid:p1:c2",
+          "snippet": "Aggregating and combining evidence from multiple passages is not straightforward when using extractive models, and multiple techniques have been proposed to address this limitation (Clark and Gardner, 2018; Min et al., 2019a)."
+        }
+      ]
+    }
+  },
+  "termination_reason": "success",
+  "duration_ms": 37,
+  "error": null
+}

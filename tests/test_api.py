@@ -39,6 +39,25 @@ class ApiTest(unittest.TestCase):
         self.assertTrue(env["ok"])
         self.assertEqual(env["data"]["paper_count"], 5)
 
+    def test_health_fields(self):
+        from pathlib import Path
+
+        tdir = Path(self.config.paths.traces_dir)
+        tdir.mkdir(parents=True, exist_ok=True)
+        for name in ("qa_trace.json", "card_trace.json", "compare_trace.json"):
+            (tdir / name).write_text("{}", encoding="utf-8")
+
+        status, env = handlers.handle_health(self.state)
+        self.assertEqual(status, 200)
+        data = env["data"]
+        self.assertIn("page_count", data)
+        # make_index: 5 篇 × 2 页 => 去重后 10 个 (paper,page)
+        self.assertEqual(data["page_count"], 10)
+        self.assertGreaterEqual(data["trace_count"], 3)
+        self.assertEqual(data["skills_count"], 2)
+        self.assertEqual(data["mcp_tool"], "query_paper_metadata")
+        self.assertEqual(data["chunk_count"], len(self.index.chunks))
+
     def test_papers(self):
         status, env = handlers.handle_papers(self.state)
         self.assertEqual(status, 200)

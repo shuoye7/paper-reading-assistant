@@ -814,3 +814,39 @@ paper-reading-assistant/
 1. **不改动源数据**：不修改 `papers/pdf/` 中已下载的 5 篇 PDF；不执行外部网络请求；不提交任何 API Key。
 2. **不覆盖真实索引**：不得用演示数据覆盖真实索引（真实索引为 83 页、243 chunks）。
 3. **验收运行**：修复后须运行 `python -m unittest discover -s tests -v`、`python scripts/build_index.py`、`python scripts/generate_traces.py`、`python scripts/check_mcp.py`，并确认速读卡/对比字段质量抽查通过，如实汇报结果与遗留问题。
+# 15. 第三轮 UI 迭代需求（证据优先的文献研究工作台）[A12]
+
+将首页从"表单页"升级为证据优先的文献研究工作台，不改变技术架构（原生 HTML/CSS/JS、零构建、零第三方 UI 库、不新增网络请求）。
+
+## 15.1 首屏项目仪表盘 [A12-1]
+
+1. 在主内容区顶部、功能标签页之前增加**一条横向数据带**（非嵌套卡片堆叠），展示：论文数、总页数、chunks、真实 trace 数、运行模式、MCP 元数据工具状态。
+2. 扩展 `GET /api/health` 增加字段：`page_count`（按索引中 `(paper_id, page)` 去重计数）、`trace_count`（`traces/*_trace.json` 数量，真实环境至少 3）、`skills_count=2`、`mcp_tool="query_paper_metadata"`；沿用 `paper_count`、`chunk_count`、`mode`、`index_loaded`。不伪造在线状态。
+3. 前端从 health 响应填值：加载中显示占位（…），请求失败显示 `--`；不得写死 5/243。
+4. 桌面为横向指标条；移动端改为 2 列网格。
+
+## 15.2 可交互引用证据抽屉 [A12-2]
+
+1. 问答每条 citation、速读卡每个字段 evidence、对比表每个 `cell.source` 均渲染为可点击**引用按钮**，按钮文本为「论文名 · 第N页 · chunk_id」。
+2. 点击从右侧打开**证据抽屉**，显示：论文名/ID、页码、chunk_id、完整 snippet、相关检索分数（有则显示）。
+3. 提供「复制引用」按钮，复制格式形如 `DPR, p.5, dpr:p5:c0`。
+4. 抽屉支持：关闭按钮、点击遮罩关闭、Esc 关闭；打开时锁定 body 滚动；关闭后焦点回到触发按钮。桌面宽约 380–420px；移动端为底部抽屉/全宽面板且不遮满整屏。
+5. 所有动态文本使用 `textContent`/`createElement`，禁止 `innerHTML`；`role="dialog"`、`aria-modal`、`aria-labelledby`；按钮有可识别名称。
+6. 证据数据从**当前响应**的 `citations` / `retrieval_hits` / `evidence` / `cell.source` 建立本地索引，不新增网络请求。
+
+## 15.3 视觉优化 [A12-3]
+
+1. 保持原生 HTML/CSS/JS、零构建、零第三方 UI 库，不改技术架构。
+2. 顶部栏、数据指标带、左侧论文库、主工作区层级明确；减少大面积空白与过多白卡片。
+3. 配色：深蓝正文、蓝色主操作、青绿色表示"引用可用/索引正常"、琥珀色表示降级/提示。
+4. 卡片圆角 ≤ 8px；统一 8px 间距；tab 改为 segmented 样式；按钮/输入框状态清晰。
+5. 速读卡五字段便于快速扫描；对比表 sticky 表头、首列强调、行 hover；引用按钮下划线/浅青灰背景与清晰焦点环。
+6. 移动端：仪表盘 2 列；证据抽屉从底部出现且不遮满整屏；表格横向滚动但不导致页面整体溢出；文本不重叠、触控尺寸合理。
+
+## 15.4 验收项 [A12]
+
+- A12-1：`/api/health` 含 `page_count`、`trace_count`(≥3)、`skills_count=2`、`mcp_tool`，前端不写死数值。
+- A12-2：三类引用均可点击打开抽屉；抽屉信息完整；复制格式正确；关闭/遮罩/Esc/焦点回归/滚动锁定可用。
+- A12-3：无 `innerHTML` 动态渲染；抽屉 ARIA 完整；视觉令牌与移动端适配达标。
+- A12-4：`tests/test_api.py` 覆盖 health 新字段；新增 `tests/test_frontend_contract.py` 静态契约测试通过。
+- 全程不覆盖真实索引与 trace、不改 `papers/pdf/`、不启动常驻服务。

@@ -1,0 +1,47 @@
+{
+  "trace_id": "acbe14990a6b4328977aafa22d0a150a",
+  "timestamp": "2026-12-02T12:06:56Z",
+  "input": {
+    "query": "元数据查询",
+    "paper_ids": [
+      "rag"
+    ],
+    "mode": "",
+    "action": "metadata"
+  },
+  "intent": "metadata",
+  "capability": "metadata",
+  "skill": null,
+  "retrieval_hits": [],
+  "citations": [],
+  "output": {
+    "items": [
+      {
+        "paper_id": "rag",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "authors": [
+          "Patrick Lewis",
+          "Ethan Perez",
+          "Aleksandra Piktus",
+          "Fabio Petroni",
+          "Vladimir Karpukhin",
+          "Naman Goyal",
+          "Heinrich Kuttler",
+          "Mike Lewis",
+          "Wen-tau Yih",
+          "Tim Rocktaschel",
+          "Sebastian Riedel",
+          "Douwe Kiela"
+        ],
+        "year": 2020,
+        "venue": "NeurIPS 2020",
+        "arxiv_id": "2005.11401",
+        "pdf_path": "papers/pdf/2005.11401.pdf"
+      }
+    ],
+    "count": 1
+  },
+  "termination_reason": "success",
+  "duration_ms": 0,
+  "error": null
+}
