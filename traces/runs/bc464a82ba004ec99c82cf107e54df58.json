@@ -1,0 +1,85 @@
+{
+  "trace_id": "bc464a82ba004ec99c82cf107e54df58",
+  "timestamp": "2026-12-02T10:17:23Z",
+  "input": {
+    "query": "What dataset does DPR use for training?",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "qa"
+  },
+  "intent": "qa",
+  "capability": "qa",
+  "skill": null,
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 3.0048,
+      "norm_score": 1.0,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 0.0353,
+      "norm_score": 0.0118,
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 2,
+      "chunk_id": "dpr:p2:c0",
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering."
+    }
+  ],
+  "output": {
+    "answer": "根据《DPR》第 2 页：Additional details about dpr method, dataset, metrics and results. [dpr:p2:c0]\n根据《DPR》第 1 页：The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. [dpr:p1:c0]\n根据《DPR》第 1 页：Dense Passage Retrieval for open-domain question answering. [dpr:p1:c0]",
+    "citations": [
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 2,
+        "chunk_id": "dpr:p2:c0",
+        "snippet": "Additional details about dpr method, dataset, metrics and results."
+      },
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 1,
+        "chunk_id": "dpr:p1:c0",
+        "snippet": "The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC."
+      },
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 1,
+        "chunk_id": "dpr:p1:c0",
+        "snippet": "Dense Passage Retrieval for open-domain question answering."
+      }
+    ]
+  },
+  "termination_reason": "success",
+  "duration_ms": 0,
+  "error": null
+}

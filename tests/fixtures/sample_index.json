@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-02T00:00:00Z",
+  "papers": ["dpr"],
+  "stats": { "paper_count": 1, "page_count": 2, "chunk_count": 2 },
+  "titles": { "dpr": "Dense Passage Retrieval for Open-Domain Question Answering" },
+  "chunks": [
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method. The dataset is Natural Questions."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "section": "3 Method",
+      "text": "Evaluation metrics include exact match. Results outperform BM25. However a limitation is the need for labelled pairs."
+    }
+  ]
+}

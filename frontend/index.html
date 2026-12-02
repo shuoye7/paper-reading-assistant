@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>文献阅读与整理助手</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>文献阅读与整理助手</h1>
+    <div class="topbar-right">
+      <span id="mode-badge" class="badge">offline</span>
+      <span id="trace-badge" class="trace">trace: -</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <section class="side-section">
+        <h2>论文目录</h2>
+        <ul id="paper-list" class="paper-list"></ul>
+      </section>
+      <section class="side-section">
+        <h2>服务状态</h2>
+        <div id="health" class="health">加载中…</div>
+      </section>
+      <section class="side-section">
+        <label class="mock-toggle">
+          <input type="checkbox" id="mock-toggle" /> 使用 mock 演示数据
+        </label>
+      </section>
+    </aside>
+
+    <main class="main">
+      <nav class="tabs" id="tabs">
+        <button class="tab active" data-tab="qa">概念问答</button>
+        <button class="tab" data-tab="card">速读卡</button>
+        <button class="tab" data-tab="compare">横向对比</button>
+        <button class="tab" data-tab="metadata">元数据</button>
+      </nav>
+
+      <div id="error-bar" class="error-bar hidden"></div>
+
+      <section class="panel active" id="panel-qa">
+        <h2>概念问答</h2>
+        <p class="hint">每个事实性结论都会附带论文名、页码与可回看的片段 ID。</p>
+        <textarea id="qa-query" rows="3" placeholder="例如：DPR 的训练数据是什么？"></textarea>
+        <fieldset class="paper-filter">
+          <legend>限定论文（可不选，默认全部）</legend>
+          <div id="qa-papers" class="checkbox-group"></div>
+        </fieldset>
+        <button id="qa-submit" class="primary">提问</button>
+        <div id="qa-result" class="result"></div>
+      </section>
+
+      <section class="panel" id="panel-card">
+        <h2>速读卡</h2>
+        <p class="hint">单篇论文的结构化速读卡：研究问题 / 方法 / 数据 / 主要结论 / 局限。</p>
+        <label>选择论文
+          <select id="card-paper"></select>
+        </label>
+        <button id="card-submit" class="primary">生成速读卡</button>
+        <div id="card-result" class="result"></div>
+      </section>
+
+      <section class="panel" id="panel-compare">
+        <h2>横向对比</h2>
+        <p class="hint">选择 2–5 篇论文，逐格对比方法 / 数据集 / 评价指标 / 主要结论 / 局限。</p>
+        <fieldset class="paper-filter">
+          <legend>选择论文（2–5 篇）</legend>
+          <div id="compare-papers" class="checkbox-group"></div>
+        </fieldset>
+        <button id="compare-submit" class="primary">生成对比表</button>
+        <div id="compare-result" class="result"></div>
+      </section>
+
+      <section class="panel" id="panel-metadata">
+        <h2>元数据</h2>
+        <p class="hint">从本地目录查询标题、作者、年份、出版物与 PDF 路径。</p>
+        <label>选择论文
+          <select id="meta-paper">
+            <option value="">全部论文</option>
+          </select>
+        </label>
+        <button id="meta-submit" class="primary">查询</button>
+        <div id="meta-result" class="result"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="mock-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

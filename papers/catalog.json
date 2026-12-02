@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "papers": [
+    {
+      "paper_id": "dpr",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "authors": [
+        "Vladimir Karpukhin",
+        "Barlas Oguz",
+        "Sewon Min",
+        "Patrick Lewis",
+        "Ledell Wu",
+        "Sergey Edunov",
+        "Danqi Chen",
+        "Wen-tau Yih"
+      ],
+      "year": 2020,
+      "venue": "EMNLP 2020",
+      "arxiv_id": "2004.04906",
+      "pdf_path": "papers/pdf/2004.04906.pdf"
+    },
+    {
+      "paper_id": "fid",
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "authors": ["Gautier Izacard", "Edouard Grave"],
+      "year": 2021,
+      "venue": "EACL 2021",
+      "arxiv_id": "2007.01282",
+      "pdf_path": "papers/pdf/2007.01282.pdf"
+    },
+    {
+      "paper_id": "rag",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": [
+        "Patrick Lewis",
+        "Ethan Perez",
+        "Aleksandra Piktus",
+        "Fabio Petroni",
+        "Vladimir Karpukhin",
+        "Naman Goyal",
+        "Heinrich Kuttler",
+        "Mike Lewis",
+        "Wen-tau Yih",
+        "Tim Rocktaschel",
+        "Sebastian Riedel",
+        "Douwe Kiela"
+      ],
+      "year": 2020,
+      "venue": "NeurIPS 2020",
+      "arxiv_id": "2005.11401",
+      "pdf_path": "papers/pdf/2005.11401.pdf"
+    },
+    {
+      "paper_id": "realm",
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "authors": [
+        "Kelvin Guu",
+        "Kenton Lee",
+        "Zora Tung",
+        "Panupong Pasupat",
+        "Ming-Wei Chang"
+      ],
+      "year": 2020,
+      "venue": "ICML 2020",
+      "arxiv_id": "2002.08909",
+      "pdf_path": "papers/pdf/2002.08909.pdf"
+    },
+    {
+      "paper_id": "atlas",
+      "title": "Atlas: Few-shot Learning with Retrieval Augmented Language Models",
+      "authors": [
+        "Gautier Izacard",
+        "Patrick Lewis",
+        "Maria Lomeli",
+        "Lucas Hosseini",
+        "Fabio Petroni",
+        "Timo Schick",
+        "Jane Dwivedi-Yu",
+        "Armand Joulin",
+        "Sebastian Riedel",
+        "Edouard Grave"
+      ],
+      "year": 2022,
+      "venue": "JMLR 2023",
+      "arxiv_id": "2208.03299",
+      "pdf_path": "papers/pdf/2208.03299.pdf"
+    }
+  ]
+}

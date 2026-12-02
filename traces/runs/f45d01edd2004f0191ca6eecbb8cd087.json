@@ -1,0 +1,232 @@
+{
+  "trace_id": "f45d01edd2004f0191ca6eecbb8cd087",
+  "timestamp": "2026-12-02T10:23:27Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "card"
+  },
+  "intent": "card",
+  "capability": "card",
+  "skill": "paper-quick-read",
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p3:c2",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 5.3541,
+      "norm_score": 1.0,
+      "snippet": "ectors. Given a question q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning..."
+    },
+    {
+      "chunk_id": "dpr:p10:c1",
+      "paper_id": "dpr",
+      "page": 10,
+      "score": 4.948,
+      "norm_score": 0.9241,
+      "snippet": "...In Artiﬁcial Intelligence and Statistics, pages 482–490. Kelvin Guu, Kenton Lee, Zora Tung, Panupong Pasupat, and Ming-Wei Chang. 2020. REALM: Retrieval-augmented language model pre-training. ArXiv, abs/2002.08909. Matthew Henderson, Rami Al-Rfou, Brian Strope, Yunhsuan Sung, L´aszl´o Luk´acs,..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 4.3335,
+      "norm_score": 0.8094,
+      "snippet": "QA datasets, it also suffers from two weaknesses. First, ICT pretraining is computationally intensive and it is not completely clear that regular sentences are good surrogates of questions in the objective function. Second, because the context encoder is not ﬁne-tuned using pairs of questions and..."
+    },
+    {
+      "chunk_id": "dpr:p9:c0",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 6.9453,
+      "norm_score": 1.0,
+      "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks,..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 5.5469,
+      "norm_score": 0.7987,
+      "snippet": "ose to retrieve relevant passages iteratively using reformulated question vectors. As an alternative approach that skips passage retrieval, Seo et al. (2019) propose to encode candidate answer phrases as vectors and directly retrieve the answers to the input questions efﬁciently. Using additional..."
+    },
+    {
+      "chunk_id": "dpr:p12:c2",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 4.0335,
+      "norm_score": 0.5808,
+      "snippet": "...us to leverage the HNSW-based FAISS index for efﬁcient low-latency retrieving, without reindexing the passages during model updates. Our loss function largely follows ORQA’s approach, which uses log probabilities of positive passages selected from the retriever model, and correct spans and passages..."
+    },
+    {
+      "chunk_id": "dpr:p4:c1",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 6.7535,
+      "norm_score": 1.0,
+      "snippet": "...with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each dataset and refer readers to..."
+    },
+    {
+      "chunk_id": "dpr:p3:c2",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 5.5611,
+      "norm_score": 0.8234,
+      "snippet": "...q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning problem (Kulis, 2013). The..."
+    },
+    {
+      "chunk_id": "dpr:p11:c3",
+      "paper_id": "dpr",
+      "page": 11,
+      "score": 5.3686,
+      "norm_score": 0.7949,
+      "snippet": "...Gupta, Matt Gardner, Yoav Goldberg, Daniel Deutch, and Jonathan Berant. 2020. Break it down: A question understanding benchmark. Transactions of the Association of Computational Linguistics (TACL). Lee Xiong, Chenyan Xiong, Ye Li, Kwok-Fung Tang, Jialin Liu, Paul Bennett, Junaid Ahmed, and Arnold..."
+    },
+    {
+      "chunk_id": "dpr:p2:c1",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 8.8491,
+      "norm_score": 1.0,
+      "snippet": "ting question-passage pairs is sufﬁcient to greatly outperform BM25. Our empirical results also suggest that additional pretraining may not be needed. Second, we verify that, in the context of open-domain question answering, a higher retrieval precision indeed translates to a higher end-to-end QA..."
+    },
+    {
+      "chunk_id": "dpr:p5:c2",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 6.6279,
+      "norm_score": 0.749,
+      "snippet": "...Retriever top-k accuracy with different numbers of training examples used in our dense passage retriever vs BM25. The results are measured on the development set of Natural Questions. Our DPR trained using 1,000 examples already outperforms BM25. tiple datasets, TREC, the smallest dataset of the..."
+    },
+    {
+      "chunk_id": "dpr:p6:c0",
+      "paper_id": "dpr",
+      "page": 6,
+      "score": 6.3433,
+      "norm_score": 0.7168,
+      "snippet": "Sample efﬁciency We explore how many training examples are needed to achieve good passage retrieval performance. Figure 1 illustrates the top-k retrieval accuracy with respect to different numbers of training examples, measured on the development set of Natural Questions. As is shown, a dense..."
+    },
+    {
+      "chunk_id": "dpr:p9:c0",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 4.6312,
+      "norm_score": 1.0,
+      "snippet": "...scores to semantically relevant text pairs, even without exact token matching. The dense representation alone, however, is typically inferior to the sparse one. While not the focus of this work, dense representations from pretrained models, along with cross-attention mechanisms, have also been..."
+    },
+    {
+      "chunk_id": "dpr:p8:c3",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 2.4899,
+      "norm_score": 0.5376,
+      "snippet": "...exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup.\n7 Related Work Passage retrieval has been an important component for open-domain QA (Voorhees, 1999). It not only effectively reduces the search space for answer extraction, but also..."
+    },
+    {
+      "chunk_id": "dpr:p1:c2",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 2.4837,
+      "norm_score": 0.5363,
+      "snippet": "...efﬁciently using maximum inner product search (MIPS) algorithms (e.g., Shrivastava and Li (2014); Guo et al. (2016)). However, it is generally believed that learning a good dense vector representation needs a large number of labeled pairs of question and contexts. Dense retrieval methods have thus..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 3,
+      "chunk_id": "dpr:p3:c2",
+      "snippet": "ectors. Given a question q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning pro"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 9,
+      "chunk_id": "dpr:p9:c0",
+      "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks, has"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 4,
+      "chunk_id": "dpr:p4:c1",
+      "snippet": "assage is also prepended with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each datas"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 2,
+      "chunk_id": "dpr:p2:c1",
+      "snippet": "ting question-passage pairs is sufﬁcient to greatly outperform BM25. Our empirical results also suggest that additional pretraining may not be needed. Second, we verify that, in the context of open-domain question answering, a higher retrieval precision indeed translates to a higher end-to-end QA ac"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 9,
+      "chunk_id": "dpr:p9:c0",
+      "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks, has"
+    }
+  ],
+  "output": {
+    "paper_id": "dpr",
+    "research_question": "ectors.",
+    "method": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020).",
+    "data": "assage is also prepended with the title of the Wikipedia article where the passage is from, along with an [SEP] token.",
+    "main_findings": "ting question-passage pairs is sufﬁcient to greatly outperform BM25.",
+    "limitations": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020).",
+    "evidence": {
+      "research_question": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 3,
+          "chunk_id": "dpr:p3:c2",
+          "snippet": "ectors. Given a question q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning pro"
+        }
+      ],
+      "method": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 9,
+          "chunk_id": "dpr:p9:c0",
+          "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks, has"
+        }
+      ],
+      "data": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 4,
+          "chunk_id": "dpr:p4:c1",
+          "snippet": "assage is also prepended with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each datas"
+        }
+      ],
+      "main_findings": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 2,
+          "chunk_id": "dpr:p2:c1",
+          "snippet": "ting question-passage pairs is sufﬁcient to greatly outperform BM25. Our empirical results also suggest that additional pretraining may not be needed. Second, we verify that, in the context of open-domain question answering, a higher retrieval precision indeed translates to a higher end-to-end QA ac"
+        }
+      ],
+      "limitations": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 9,
+          "chunk_id": "dpr:p9:c0",
+          "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks, has"
+        }
+      ]
+    }
+  },
+  "termination_reason": "success",
+  "duration_ms": 2,
+  "error": null
+}

@@ -1,0 +1,21 @@
+# 密钥与本地配置（仅提交示例，绝不提交真实 Key）
+config.json
+config.local.json
+config.*.json
+!config.example.json
+.env
+
+# Python 运行临时物
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 操作系统
+.DS_Store
+
+# 运行中间产物（保留交付物：data/index/index.json、traces/*.json、traces/runs/*.json）
+data/chunks/
+data/**/*.tmp
+*.log
+!evidence/*.log

@@ -1,0 +1,176 @@
+{
+  "trace_id": "1ad40fa10720431d9dadbf287e927f73",
+  "timestamp": "2026-12-02T10:17:23Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "card"
+  },
+  "intent": "card",
+  "capability": "card",
+  "skill": "paper-quick-read",
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.0092,
+      "norm_score": 1.0,
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is..."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.767,
+      "norm_score": 1.0,
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0749,
+      "norm_score": 0.0424,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.5485,
+      "norm_score": 1.0,
+      "snippet": "...Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0403,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.1606,
+      "norm_score": 1.0,
+      "snippet": "...The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled data."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0538,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.0528,
+      "norm_score": 1.0,
+      "snippet": "...TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled data."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    }
+  ],
+  "output": {
+    "paper_id": "dpr",
+    "research_question": "Dense Passage Retrieval for open-domain question answering.",
+    "method": "Dense Passage Retrieval for open-domain question answering.",
+    "data": "Dense Passage Retrieval for open-domain question answering.",
+    "main_findings": "Dense Passage Retrieval for open-domain question answering.",
+    "limitations": "Dense Passage Retrieval for open-domain question answering.",
+    "evidence": {
+      "research_question": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 1,
+          "chunk_id": "dpr:p1:c0",
+          "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+        }
+      ],
+      "method": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 1,
+          "chunk_id": "dpr:p1:c0",
+          "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+        }
+      ],
+      "data": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 1,
+          "chunk_id": "dpr:p1:c0",
+          "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+        }
+      ],
+      "main_findings": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 1,
+          "chunk_id": "dpr:p1:c0",
+          "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+        }
+      ],
+      "limitations": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 1,
+          "chunk_id": "dpr:p1:c0",
+          "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+        }
+      ]
+    }
+  },
+  "termination_reason": "success",
+  "duration_ms": 0,
+  "error": null
+}

@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-02T11:29:56Z",
+  "transport": "stdio",
+  "server": "paper-reading-assistant/mcp_server.py",
+  "redacted": true,
+  "exchanges": [
+    {
+      "request": {
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2024-11-05",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "check_mcp",
+            "version": "1.0"
+          }
+        }
+      },
+      "response_summary": {
+        "protocolVersion": "2024-11-05",
+        "serverInfo": {
+          "name": "paper-reading-assistant",
+          "version": "1.0.0"
+        },
+        "capabilities": {
+          "tools": {}
+        }
+      },
+      "ok": true
+    },
+    {
+      "request": {
+        "method": "tools/list",
+        "params": {}
+      },
+      "response_summary": {
+        "tools": [
+          "query_paper_metadata"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "request": {
+        "method": "tools/call",
+        "params": {
+          "name": "query_paper_metadata",
+          "arguments": {
+            "paper_id": "dpr"
+          }
+        }
+      },
+      "response_summary": {
+        "isError": false,
+        "count": 1,
+        "first_paper": "dpr"
+      },
+      "ok": true
+    }
+  ],
+  "stderr": ""
+}

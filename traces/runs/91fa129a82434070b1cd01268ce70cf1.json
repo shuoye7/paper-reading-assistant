@@ -1,0 +1,133 @@
+{
+  "trace_id": "91fa129a82434070b1cd01268ce70cf1",
+  "timestamp": "2026-12-02T11:26:43Z",
+  "input": {
+    "query": "What dataset does DPR use?",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "qa"
+  },
+  "intent": "qa",
+  "capability": "qa",
+  "skill": null,
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 6.4679,
+      "norm_score": 1.0,
+      "snippet": "ngle REALMNews (Guu et al., 2020) 40.4 - 40.7 42.9 Single\nBM25 32.6 52.4 29.9 24.9 38.1\nDPR 41.5 56.8 34.6 25.9 29.8\nBM25+DPR 39.0 57.0 35.2 28.0 36.7 Multi DPR 41.5 56.8 42.4 49.4 24.1 BM25+DPR 38.8 57.9 41.1 50.6 35.8 Table 4: End-to-end QA (Exact Match) Accuracy. The ﬁrst block of results are..."
+    },
+    {
+      "chunk_id": "dpr:p8:c2",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 6.0938,
+      "norm_score": 0.9422,
+      "snippet": "eval model using pairs of questions and answers. The additional pretraining tasks are likely more useful only when the target training sets are small. Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the..."
+    },
+    {
+      "chunk_id": "dpr:p7:c2",
+      "paper_id": "dpr",
+      "page": 7,
+      "score": 5.9716,
+      "norm_score": 0.9233,
+      "snippet": "...we sample one positive and ˜m− 1 negative passages from the top 100 passages returned by the retrieval system (BM25 or DPR) for each question. ˜m is a hyper-parameter and we use ˜m = 24 in all the experiments. The training objective is to maximize the marginal log-likelihood of all the correct..."
+    },
+    {
+      "chunk_id": "dpr:p5:c0",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 5.7421,
+      "norm_score": 0.8878,
+      "snippet": "...NQ TriviaQA WQ TREC SQuAD NQ TriviaQA WQ TREC SQuAD None BM25 59.1 66.9 55.0 70.9 68.8 73.7 76.7 71.1 84.1 80.0 Single DPR 78.4 79.4 73.2 79.8 63.2 85.4 85.0 81.4 89.1 77.2 BM25 + DPR 76.6 79.8 71.0 85.2 71.5 83.8 84.5 80.5 92.7 81.3 Multi DPR 79.4 78.8 75.0 89.1 51.6 86.0 84.7 82.9 93.9 67.6 BM25..."
+    },
+    {
+      "chunk_id": "dpr:p2:c3",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 5.6398,
+      "norm_score": 0.872,
+      "snippet": "...which is the fraction of questions for which CF contains a span that answers the question.\n3 Dense Passage Retriever (DPR) We focus our research in this work on improving the retrieval component in open-domain QA. Given a collection of M text passages, the goal of our dense passage retriever (DPR)..."
+    },
+    {
+      "chunk_id": "dpr:p4:c1",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 5.5417,
+      "norm_score": 0.8568,
+      "snippet": "...with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each dataset and refer readers to..."
+    },
+    {
+      "chunk_id": "dpr:p12:c0",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 5.513,
+      "norm_score": 0.8524,
+      "snippet": "A Distant Supervision When training our ﬁnal DPR model using Natural Questions, we use the passages in our collection that best match the gold context as the positive passages. As some QA datasets contain only the question and answer pairs, it is thus interesting to see when using the passages that..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 5.4298,
+      "norm_score": 0.8395,
+      "snippet": "...the question encoder and reader. Their approach outperforms the BM25 plus reader paradigm on multiple open-domain QA datasets in QA accuracy, and is further extended by REALM (Guu et al., 2020), which includes tuning the passage encoder asynchronously by re-indexing the passages during training...."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 8,
+      "chunk_id": "dpr:p8:c1",
+      "snippet": "Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets (all except SQuAD)."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 8,
+      "chunk_id": "dpr:p8:c1",
+      "snippet": "Overall, our DPR-based models outperform the previous stateof-the-art results on four out of the ﬁve datasets, with 1% to 12% absolute differences in exact match accuracy."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 8,
+      "chunk_id": "dpr:p8:c2",
+      "snippet": "Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the performance, achieving the new state of the art."
+    }
+  ],
+  "output": {
+    "answer": "根据《DPR》第 8 页：Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets (all except SQuAD). [dpr:p8:c1]\n根据《DPR》第 8 页：Overall, our DPR-based models outperform the previous stateof-the-art results on four out of the ﬁve datasets, with 1% to 12% absolute differences in exact match accuracy. [dpr:p8:c1]\n根据《DPR》第 8 页：Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the performance, achieving the new state of the art. [dpr:p8:c2]",
+    "citations": [
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 8,
+        "chunk_id": "dpr:p8:c1",
+        "snippet": "Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets (all except SQuAD)."
+      },
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 8,
+        "chunk_id": "dpr:p8:c1",
+        "snippet": "Overall, our DPR-based models outperform the previous stateof-the-art results on four out of the ﬁve datasets, with 1% to 12% absolute differences in exact match accuracy."
+      },
+      {
+        "paper_id": "dpr",
+        "paper_name": "DPR",
+        "page": 8,
+        "chunk_id": "dpr:p8:c2",
+        "snippet": "Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the performance, achieving the new state of the art."
+      }
+    ]
+  },
+  "termination_reason": "success",
+  "duration_ms": 2,
+  "error": null
+}

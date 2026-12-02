@@ -1,0 +1,43 @@
+{
+  "trace_id": "ad7c9e6fa7b8473f9437d0c90f9a07c6",
+  "timestamp": "2026-12-02T10:23:28Z",
+  "input": {
+    "query": "元数据查询",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "metadata"
+  },
+  "intent": "metadata",
+  "capability": "metadata",
+  "skill": null,
+  "retrieval_hits": [],
+  "citations": [],
+  "output": {
+    "items": [
+      {
+        "paper_id": "dpr",
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "authors": [
+          "Vladimir Karpukhin",
+          "Barlas Oguz",
+          "Sewon Min",
+          "Patrick Lewis",
+          "Ledell Wu",
+          "Sergey Edunov",
+          "Danqi Chen",
+          "Wen-tau Yih"
+        ],
+        "year": 2020,
+        "venue": "EMNLP 2020",
+        "arxiv_id": "2004.04906",
+        "pdf_path": "papers/pdf/2004.04906.pdf"
+      }
+    ],
+    "count": 1
+  },
+  "termination_reason": "success",
+  "duration_ms": 0,
+  "error": null
+}

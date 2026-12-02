@@ -1,0 +1,13 @@
+{
+  "llm": {
+    "provider": "openai",
+    "api_key": "",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "mode": "offline"
+  },
+  "timeouts": {
+    "llm_timeout": 8,
+    "llm_max_retries": 1
+  }
+}

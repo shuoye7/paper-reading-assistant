@@ -1,0 +1,432 @@
+{
+  "trace_id": "e9a5ed3d365841db817be44903640fa3",
+  "timestamp": "2026-12-02T11:30:52Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "dpr"
+    ],
+    "mode": "",
+    "action": "card"
+  },
+  "intent": "card",
+  "capability": "card",
+  "skill": "paper-quick-read",
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p3:c2",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 8.9943,
+      "norm_score": 1.0,
+      "snippet": "ectors. Given a question q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 6.9573,
+      "norm_score": 0.7735,
+      "snippet": "QA datasets, it also suffers from two weaknesses. First, ICT pretraining is computationally intensive and it is not completely clear that regular sentences are good surrogates of questions in the objective function. Second, because the context encoder is not ﬁne-tuned using pairs of questions and..."
+    },
+    {
+      "chunk_id": "dpr:p2:c3",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 5.0794,
+      "norm_score": 0.5647,
+      "snippet": "n top-k retrieval accuracy, which is the fraction of questions for which CF contains a span that answers the question.\n3 Dense Passage Retriever (DPR) We focus our research in this work on improving the retrieval component in open-domain QA. Given a collection of M text passages, the goal of our..."
+    },
+    {
+      "chunk_id": "dpr:p2:c2",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 4.1784,
+      "norm_score": 0.4646,
+      "snippet": "...on multiple QA datasets in the open-retrieval setting, compared to several, much complicated systems.\n2 Background The problem of open-domain QA studied in this paper can be described as follows. Given a factoid question, such as “Who ﬁrst voiced Meg on Family Guy?” or “Where was the 8th Dalai Lama..."
+    },
+    {
+      "chunk_id": "dpr:p9:c2",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 3.7509,
+      "norm_score": 0.417,
+      "snippet": "...2019), achieving good performance on open-domain QA and other knowledge-intensive tasks.\n8 Conclusion In this work, we demonstrated that dense retrieval can outperform and potentially replace the traditional sparse retrieval component in open-domain question answering. While a simple dual-encoder..."
+    },
+    {
+      "chunk_id": "dpr:p3:c0",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 3.6746,
+      "norm_score": 0.4085,
+      "snippet": "At run-time, DPR applies a different encoder EQ(·) that maps the input question to a d-dimensional vector, and retrieves k passages of which vectors are the closest to the question vector. We deﬁne the similarity between the question and the passage using the dot product of their vectors: sim(q,p)..."
+    },
+    {
+      "chunk_id": "dpr:p5:c2",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 3.6589,
+      "norm_score": 0.4068,
+      "snippet": "...examples used in our dense passage retriever vs BM25. The results are measured on the development set of Natural Questions. Our DPR trained using 1,000 examples already outperforms BM25. tiple datasets, TREC, the smallest dataset of the ﬁve, beneﬁts greatly from more training examples. In contrast,..."
+    },
+    {
+      "chunk_id": "dpr:p10:c1",
+      "paper_id": "dpr",
+      "page": 10,
+      "score": 2.9252,
+      "norm_score": 0.3252,
+      "snippet": "...In Artiﬁcial Intelligence and Statistics, pages 482–490. Kelvin Guu, Kenton Lee, Zora Tung, Panupong Pasupat, and Ming-Wei Chang. 2020. REALM: Retrieval-augmented language model pre-training. ArXiv, abs/2002.08909. Matthew Henderson, Rami Al-Rfou, Brian Strope, Yunhsuan Sung, L´aszl´o Luk´acs,..."
+    },
+    {
+      "chunk_id": "dpr:p9:c0",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 10.0019,
+      "norm_score": 1.0,
+      "snippet": "been used as the standard method applied broadly to various QA tasks (e.g., Chen et al., 2017; Yang et al., 2019a,b; Nie et al., 2019; Min et al., 2019a; Wolfson et al., 2020). Augmenting text-based retrieval with external structured information, such as knowledge graph and Wikipedia hyperlinks,..."
+    },
+    {
+      "chunk_id": "dpr:p12:c2",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 8.6985,
+      "norm_score": 0.8697,
+      "snippet": "...us to leverage the HNSW-based FAISS index for efﬁcient low-latency retrieving, without reindexing the passages during model updates. Our loss function largely follows ORQA’s approach, which uses log probabilities of positive passages selected from the retriever model, and correct spans and passages..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 8.6943,
+      "norm_score": 0.8693,
+      "snippet": "ose to retrieve relevant passages iteratively using reformulated question vectors. As an alternative approach that skips passage retrieval, Seo et al. (2019) propose to encode candidate answer phrases as vectors and directly retrieve the answers to the input questions efﬁciently. Using additional..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 7.5287,
+      "norm_score": 0.7527,
+      "snippet": "QA datasets, it also suffers from two weaknesses. First, ICT pretraining is computationally intensive and it is not completely clear that regular sentences are good surrogates of questions in the objective function. Second, because the context encoder is not ﬁne-tuned using pairs of questions and..."
+    },
+    {
+      "chunk_id": "dpr:p5:c0",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 5.8314,
+      "norm_score": 0.583,
+      "snippet": "Training Retriever Top-20 Top-100 NQ TriviaQA WQ TREC SQuAD NQ TriviaQA WQ TREC SQuAD None BM25 59.1 66.9 55.0 70.9 68.8 73.7 76.7 71.1 84.1 80.0 Single DPR 78.4 79.4 73.2 79.8 63.2 85.4 85.0 81.4 89.1 77.2 BM25 + DPR 76.6 79.8 71.0 85.2 71.5 83.8 84.5 80.5 92.7 81.3 Multi DPR 79.4 78.8 75.0 89.1..."
+    },
+    {
+      "chunk_id": "dpr:p12:c1",
+      "paper_id": "dpr",
+      "page": 12,
+      "score": 5.7064,
+      "norm_score": 0.5705,
+      "snippet": "Qualitative Analysis Although DPR performs better than BM25 in general, the retrieved passages of these two retrievers actually differ qualitatively. Methods like BM25 are sensitive to highly selective keywords and phrases, but cannot capture lexical variations or semantic relationships well. In..."
+    },
+    {
+      "chunk_id": "dpr:p9:c2",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 5.5047,
+      "norm_score": 0.5504,
+      "snippet": "...2019), achieving good performance on open-domain QA and other knowledge-intensive tasks.\n8 Conclusion In this work, we demonstrated that dense retrieval can outperform and potentially replace the traditional sparse retrieval component in open-domain question answering. While a simple dual-encoder..."
+    },
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 5.0196,
+      "norm_score": 0.5019,
+      "snippet": "...Match) Accuracy. The ﬁrst block of results are copied from their cited papers. REALMWiki and REALMNews are the same model but pretrained on Wikipedia and CC-News, respectively. Single and Multi denote that our Dense Passage Retriever (DPR) is trained using individual or combined training datasets..."
+    },
+    {
+      "chunk_id": "dpr:p4:c1",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 13.0367,
+      "norm_score": 1.0,
+      "snippet": "...with the title of the Wikipedia article where the passage is from, along with an [SEP] token.\n4.2 Question Answering Datasets We use the same ﬁve QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019). Below we brieﬂy describe each dataset and refer readers to..."
+    },
+    {
+      "chunk_id": "dpr:p4:c2",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 7.2011,
+      "norm_score": 0.5524,
+      "snippet": "...the matching is failed due to different Wikipedia versions or pre-processing. Table 1 shows the number of questions in training/dev/test sets for all the datasets and the actual questions used for training the retriever.\n5 Experiments: Passage Retrieval\nIn this section, we evaluate the retrieval..."
+    },
+    {
+      "chunk_id": "dpr:p13:c1",
+      "paper_id": "dpr",
+      "page": 13,
+      "score": 5.7927,
+      "norm_score": 0.4443,
+      "snippet": "...from the same question). The question encoder’s initial state is taken from a DPR model previously trained on the NQ dataset. The reader’s initial state is a BERT-base model. In terms of the end-to-end QA results, our joint-training scheme does not provide better results compared to the usual..."
+    },
+    {
+      "chunk_id": "dpr:p5:c0",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 5.6514,
+      "norm_score": 0.4335,
+      "snippet": "Training Retriever Top-20 Top-100 NQ TriviaQA WQ TREC SQuAD NQ TriviaQA WQ TREC SQuAD None BM25 59.1 66.9 55.0 70.9 68.8 73.7 76.7 71.1 84.1 80.0 Single DPR 78.4 79.4 73.2 79.8 63.2 85.4 85.0 81.4 89.1 77.2 BM25 + DPR 76.6 79.8 71.0 85.2 71.5 83.8 84.5 80.5 92.7 81.3 Multi DPR 79.4 78.8 75.0 89.1..."
+    },
+    {
+      "chunk_id": "dpr:p3:c2",
+      "paper_id": "dpr",
+      "page": 3,
+      "score": 5.5611,
+      "norm_score": 0.4266,
+      "snippet": "...q at run-time, we derive its embedding vq = EQ(q) and retrieve the top k passages with embeddings closest to vq.\n3.2 Training Training the encoders so that the dot-product similarity (Eq. (1)) becomes a good ranking function for retrieval is essentially a metric learning problem (Kulis, 2013). The..."
+    },
+    {
+      "chunk_id": "dpr:p11:c3",
+      "paper_id": "dpr",
+      "page": 11,
+      "score": 5.3686,
+      "norm_score": 0.4118,
+      "snippet": "...Gupta, Matt Gardner, Yoav Goldberg, Daniel Deutch, and Jonathan Berant. 2020. Break it down: A question understanding benchmark. Transactions of the Association of Computational Linguistics (TACL). Lee Xiong, Chenyan Xiong, Ye Li, Kwok-Fung Tang, Jialin Liu, Paul Bennett, Junaid Ahmed, and Arnold..."
+    },
+    {
+      "chunk_id": "dpr:p6:c2",
+      "paper_id": "dpr",
+      "page": 6,
+      "score": 5.3573,
+      "norm_score": 0.4109,
+      "snippet": "...65.0 77.3 84.4\nG.+BM25(2) 31+64 \u0013 64.5 76.4 84.0\nG.+BM25(1) 127+128 \u0013 65.8 78.0 84.9 Table 3: Comparison of different training schemes, measured as top-k retrieval accuracy on Natural Questions (development set). #N: number of negative examples, IB: in-batch training. G.+BM25(1) and G.+BM25(2)..."
+    },
+    {
+      "chunk_id": "dpr:p2:c2",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 4.8186,
+      "norm_score": 0.3696,
+      "snippet": "chieve comparable or better results on multiple QA datasets in the open-retrieval setting, compared to several, much complicated systems.\n2 Background The problem of open-domain QA studied in this paper can be described as follows. Given a factoid question, such as “Who ﬁrst voiced Meg on Family..."
+    },
+    {
+      "chunk_id": "dpr:p2:c1",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 8.8491,
+      "norm_score": 1.0,
+      "snippet": "ting question-passage pairs is sufﬁcient to greatly outperform BM25. Our empirical results also suggest that additional pretraining may not be needed. Second, we verify that, in the context of open-domain question answering, a higher retrieval precision indeed translates to a higher end-to-end QA..."
+    },
+    {
+      "chunk_id": "dpr:p9:c2",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 8.5022,
+      "norm_score": 0.9608,
+      "snippet": "...and T5 (Raffel et al., 2019), achieving good performance on open-domain QA and other knowledge-intensive tasks.\n8 Conclusion In this work, we demonstrated that dense retrieval can outperform and potentially replace the traditional sparse retrieval component in open-domain question answering. While..."
+    },
+    {
+      "chunk_id": "dpr:p5:c2",
+      "paper_id": "dpr",
+      "page": 5,
+      "score": 6.6279,
+      "norm_score": 0.749,
+      "snippet": "...Retriever top-k accuracy with different numbers of training examples used in our dense passage retriever vs BM25. The results are measured on the development set of Natural Questions. Our DPR trained using 1,000 examples already outperforms BM25. tiple datasets, TREC, the smallest dataset of the..."
+    },
+    {
+      "chunk_id": "dpr:p6:c0",
+      "paper_id": "dpr",
+      "page": 6,
+      "score": 6.3433,
+      "norm_score": 0.7168,
+      "snippet": "Sample efﬁciency We explore how many training examples are needed to achieve good passage retrieval performance. Figure 1 illustrates the top-k retrieval accuracy with respect to different numbers of training examples, measured on the development set of Natural Questions. As is shown, a dense..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 5.7755,
+      "norm_score": 0.6527,
+      "snippet": "...of questions and relevant passages, Lee et al. (2019) jointly train the question encoder and reader. Their approach outperforms the BM25 plus reader paradigm on multiple open-domain QA datasets in QA accuracy, and is further extended by REALM (Guu et al., 2020), which includes tuning the passage..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 4.0118,
+      "norm_score": 0.4534,
+      "snippet": "...all pairs of questions and passages in a batch. Our Dense Passage Retriever (DPR) is exceptionally strong. It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs...."
+    },
+    {
+      "chunk_id": "dpr:p8:c1",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 3.9229,
+      "norm_score": 0.4433,
+      "snippet": "...56.8 42.4 49.4 24.1 BM25+DPR 38.8 57.9 41.1 50.6 35.8 Table 4: End-to-end QA (Exact Match) Accuracy. The ﬁrst block of results are copied from their cited papers. REALMWiki and REALMNews are the same model but pretrained on Wikipedia and CC-News, respectively. Single and Multi denote that our Dense..."
+    },
+    {
+      "chunk_id": "dpr:p1:c2",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 3.6676,
+      "norm_score": 0.4145,
+      "snippet": "...needs a large number of labeled pairs of question and contexts. Dense retrieval methods have thus never be shown to outperform TF-IDF/BM25 for opendomain QA before ORQA (Lee et al., 2019), which proposes a sophisticated inverse cloze task (ICT) objective, predicting the blocks that contain the..."
+    },
+    {
+      "chunk_id": "dpr:p8:c3",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 5.1666,
+      "norm_score": 1.0,
+      "snippet": "s to only marginal loss in exact match accuracy (40.8 vs. 41.5 EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup.\n7 Related Work Passage retrieval has been an important component for open-domain QA (Voorhees, 1999). It not only effectively reduces the search space for answer..."
+    },
+    {
+      "chunk_id": "dpr:p9:c0",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 4.6312,
+      "norm_score": 0.8964,
+      "snippet": "...scores to semantically relevant text pairs, even without exact token matching. The dense representation alone, however, is typically inferior to the sparse one. While not the focus of this work, dense representations from pretrained models, along with cross-attention mechanisms, have also been..."
+    },
+    {
+      "chunk_id": "dpr:p7:c0",
+      "paper_id": "dpr",
+      "page": 7,
+      "score": 3.8631,
+      "norm_score": 0.7477,
+      "snippet": "...on 21-million passages is resource intensive, but can be easily parallelized, taking roughly 8.8 hours on 8 GPUs. However, building the FAISS index on 21-million vectors on a single server takes 8.5 hours. In comparison, building an inverted index using Lucene is much cheaper and takes only about..."
+    },
+    {
+      "chunk_id": "dpr:p8:c2",
+      "paper_id": "dpr",
+      "page": 8,
+      "score": 3.6109,
+      "norm_score": 0.6989,
+      "snippet": "eval model using pairs of questions and answers. The additional pretraining tasks are likely more useful only when the target training sets are small. Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the..."
+    },
+    {
+      "chunk_id": "dpr:p4:c2",
+      "paper_id": "dpr",
+      "page": 4,
+      "score": 3.142,
+      "norm_score": 0.6081,
+      "snippet": "reading comprehension. Annotators were presented with a Wikipedia paragraph, and asked to write questions that could be answered from the given text. Although SQuAD has been used previously for open-domain QA research, it is not ideal because many questions lack context in absence of the provided..."
+    },
+    {
+      "chunk_id": "dpr:p1:c2",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 2.4837,
+      "norm_score": 0.4807,
+      "snippet": "...efﬁciently using maximum inner product search (MIPS) algorithms (e.g., Shrivastava and Li (2014); Guo et al. (2016)). However, it is generally believed that learning a good dense vector representation needs a large number of labeled pairs of question and contexts. Dense retrieval methods have thus..."
+    },
+    {
+      "chunk_id": "dpr:p9:c1",
+      "paper_id": "dpr",
+      "page": 9,
+      "score": 2.4232,
+      "norm_score": 0.469,
+      "snippet": "...additional pretraining or complex joint training schemes. DPR has also been used as an important module in very recent work. For instance, extending the idea of leveraging hard negatives, Xiong et al. (2020a) use the retrieval model trained in the previous iteration to discover new negatives and..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 2.1596,
+      "norm_score": 0.418,
+      "snippet": "QA datasets, it also suffers from two weaknesses. First, ICT pretraining is computationally intensive and it is not completely clear that regular sentences are good surrogates of questions in the objective function. Second, because the context encoder is not ﬁne-tuned using pairs of questions and..."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 3,
+      "chunk_id": "dpr:p3:c2",
+      "snippet": "The goal is to create a vector space such that relevant pairs of questions and passages will have smaller distance (i.e., higher similarity) than the irrelevant ones, by learning a better embedding function."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 9,
+      "chunk_id": "dpr:p9:c0",
+      "snippet": "Using labeled pairs of queries and documents, discriminatively trained dense encoders have become popular recently (Yih et al., 2011; Huang et al., 2013; Gillick et al., 2019), with applications to cross-lingual document retrieval, ad relevance prediction, Web search and entity retrieval. Such approaches complement the sparse vector methods as they can potentially give high similarity scores to semantically relevant text pairs, even without exact token matching."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 4,
+      "chunk_id": "dpr:p4:c1",
+      "snippet": "4.2 Question Answering Datasets We use the same five QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019)."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 2,
+      "chunk_id": "dpr:p2:c0",
+      "snippet": "It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs. 33.3%) in the open Natural Questions setting (Lee et al., 2019; Kwiatkowski et al., 2019)."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 9,
+      "chunk_id": "dpr:p9:c0",
+      "snippet": "The dense representation alone, however, is typically inferior to the sparse one."
+    }
+  ],
+  "output": {
+    "paper_id": "dpr",
+    "research_question": "The goal is to create a vector space such that relevant pairs of questions and passages will have smaller distance (i.e., higher similarity) than the irrelevant ones, by learning a better embedding function.",
+    "method": "Using labeled pairs of queries and documents, discriminatively trained dense encoders have become popular recently (Yih et al., 2011; Huang et al., 2013; Gillick et al., 2019), with applications to cross-lingual document retrieval, ad relevance prediction, Web search and entity retrieval.",
+    "data": "4.2 Question Answering Datasets We use the same five QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019).",
+    "main_findings": "It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs. 33.3%) in the open Natural Questions setting (Lee et al., 2019; Kwiatkowski et al., 2019).",
+    "limitations": "The dense representation alone, however, is typically inferior to the sparse one.",
+    "evidence": {
+      "research_question": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 3,
+          "chunk_id": "dpr:p3:c2",
+          "snippet": "The goal is to create a vector space such that relevant pairs of questions and passages will have smaller distance (i.e., higher similarity) than the irrelevant ones, by learning a better embedding function."
+        }
+      ],
+      "method": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 9,
+          "chunk_id": "dpr:p9:c0",
+          "snippet": "Using labeled pairs of queries and documents, discriminatively trained dense encoders have become popular recently (Yih et al., 2011; Huang et al., 2013; Gillick et al., 2019), with applications to cross-lingual document retrieval, ad relevance prediction, Web search and entity retrieval. Such approaches complement the sparse vector methods as they can potentially give high similarity scores to semantically relevant text pairs, even without exact token matching."
+        }
+      ],
+      "data": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 4,
+          "chunk_id": "dpr:p4:c1",
+          "snippet": "4.2 Question Answering Datasets We use the same five QA datasets and training/dev/testing splitting method as in previous work (Lee et al., 2019)."
+        }
+      ],
+      "main_findings": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 2,
+          "chunk_id": "dpr:p2:c0",
+          "snippet": "It not only outperforms BM25 by a large margin (65.2% vs. 42.9% in Top-5 accuracy), but also results in a substantial improvement on the end-to-end QA accuracy compared to ORQA (41.5% vs. 33.3%) in the open Natural Questions setting (Lee et al., 2019; Kwiatkowski et al., 2019)."
+        }
+      ],
+      "limitations": [
+        {
+          "paper_id": "dpr",
+          "paper_name": "DPR",
+          "page": 9,
+          "chunk_id": "dpr:p9:c0",
+          "snippet": "The dense representation alone, however, is typically inferior to the sparse one."
+        }
+      ]
+    }
+  },
+  "termination_reason": "success",
+  "duration_ms": 46,
+  "error": null
+}

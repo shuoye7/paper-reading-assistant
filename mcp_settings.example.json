@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "paper-reading-assistant": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "description": "文献阅读与整理助手元数据工具（query_paper_metadata），从本地 papers/catalog.json 查询，不联网。"
+    }
+  }
+}

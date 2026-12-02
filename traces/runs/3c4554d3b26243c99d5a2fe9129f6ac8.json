@@ -1,0 +1,551 @@
+{
+  "trace_id": "3c4554d3b26243c99d5a2fe9129f6ac8",
+  "timestamp": "2026-12-02T10:17:23Z",
+  "input": {
+    "query": "",
+    "paper_ids": [
+      "dpr",
+      "fid",
+      "rag"
+    ],
+    "mode": "",
+    "action": "compare"
+  },
+  "intent": "compare",
+  "capability": "compare",
+  "skill": "paper-compare",
+  "retrieval_hits": [
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.767,
+      "norm_score": 1.0,
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0749,
+      "norm_score": 0.0424,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 1.9638,
+      "norm_score": 1.0,
+      "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 0.0749,
+      "norm_score": 0.0382,
+      "snippet": "Additional details about fid method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 1.1661,
+      "norm_score": 1.0,
+      "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 0.0749,
+      "norm_score": 0.0643,
+      "snippet": "Additional details about rag method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.5485,
+      "norm_score": 1.0,
+      "snippet": "...Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled..."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0403,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 1.0,
+      "snippet": "Additional details about fid method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 0.0393,
+      "norm_score": 0.6287,
+      "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 1.0,
+      "snippet": "Additional details about rag method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 0.0379,
+      "norm_score": 0.6062,
+      "snippet": "...Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 3.4326,
+      "norm_score": 1.0,
+      "snippet": "...a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled data."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0182,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 2.1332,
+      "norm_score": 1.0,
+      "snippet": "...models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0293,
+      "snippet": "Additional details about fid method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 2.0568,
+      "norm_score": 1.0,
+      "snippet": "...tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0304,
+      "snippet": "Additional details about rag method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.1606,
+      "norm_score": 1.0,
+      "snippet": "...The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled data."
+    },
+    {
+      "chunk_id": "dpr:p2:c0",
+      "paper_id": "dpr",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0538,
+      "snippet": "Additional details about dpr method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 1.2898,
+      "norm_score": 1.0,
+      "snippet": "...method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "chunk_id": "fid:p2:c0",
+      "paper_id": "fid",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0484,
+      "snippet": "Additional details about fid method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 1.2437,
+      "norm_score": 1.0,
+      "snippet": "...and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "chunk_id": "rag:p2:c0",
+      "paper_id": "rag",
+      "page": 2,
+      "score": 0.0625,
+      "norm_score": 0.0502,
+      "snippet": "Additional details about rag method, dataset, metrics and results."
+    },
+    {
+      "chunk_id": "dpr:p1:c0",
+      "paper_id": "dpr",
+      "page": 1,
+      "score": 1.0528,
+      "norm_score": 1.0,
+      "snippet": "...TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelled data."
+    },
+    {
+      "chunk_id": "fid:p1:c0",
+      "paper_id": "fid",
+      "page": 1,
+      "score": 1.1701,
+      "norm_score": 1.0,
+      "snippet": "...The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "chunk_id": "rag:p1:c0",
+      "paper_id": "rag",
+      "page": 1,
+      "score": 1.1282,
+      "norm_score": 1.0,
+      "snippet": "...includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    }
+  ],
+  "citations": [
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c0",
+      "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 1,
+      "chunk_id": "rag:p1:c0",
+      "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 2,
+      "chunk_id": "fid:p2:c0",
+      "snippet": "Additional details about fid method, dataset, metrics and results."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 2,
+      "chunk_id": "rag:p2:c0",
+      "snippet": "Additional details about rag method, dataset, metrics and results."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c0",
+      "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 1,
+      "chunk_id": "rag:p1:c0",
+      "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c0",
+      "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 1,
+      "chunk_id": "rag:p1:c0",
+      "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    },
+    {
+      "paper_id": "dpr",
+      "paper_name": "DPR",
+      "page": 1,
+      "chunk_id": "dpr:p1:c0",
+      "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+    },
+    {
+      "paper_id": "fid",
+      "paper_name": "FiD",
+      "page": 1,
+      "chunk_id": "fid:p1:c0",
+      "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+    },
+    {
+      "paper_id": "rag",
+      "paper_name": "RAG",
+      "page": 1,
+      "chunk_id": "rag:p1:c0",
+      "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+    }
+  ],
+  "output": {
+    "papers": [
+      "dpr",
+      "fid",
+      "rag"
+    ],
+    "dimensions": [
+      "方法",
+      "数据集",
+      "评价指标",
+      "主要结论",
+      "局限"
+    ],
+    "cells": [
+      [
+        {
+          "dimension": "方法",
+          "paper_id": "dpr",
+          "text": "Dense Passage Retrieval for open-domain question answering.",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 1,
+            "chunk_id": "dpr:p1:c0",
+            "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+          }
+        },
+        {
+          "dimension": "方法",
+          "paper_id": "fid",
+          "text": "FiD leverages passage retrieval with generative models.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 1,
+            "chunk_id": "fid:p1:c0",
+            "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+          }
+        },
+        {
+          "dimension": "方法",
+          "paper_id": "rag",
+          "text": "Retrieval-Augmented Generation for knowledge-intensive tasks.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 1,
+            "chunk_id": "rag:p1:c0",
+            "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "数据集",
+          "paper_id": "dpr",
+          "text": "Dense Passage Retrieval for open-domain question answering.",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 1,
+            "chunk_id": "dpr:p1:c0",
+            "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+          }
+        },
+        {
+          "dimension": "数据集",
+          "paper_id": "fid",
+          "text": "Additional details about fid method, dataset, metrics and results.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 2,
+            "chunk_id": "fid:p2:c0",
+            "snippet": "Additional details about fid method, dataset, metrics and results."
+          }
+        },
+        {
+          "dimension": "数据集",
+          "paper_id": "rag",
+          "text": "Additional details about rag method, dataset, metrics and results.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 2,
+            "chunk_id": "rag:p2:c0",
+            "snippet": "Additional details about rag method, dataset, metrics and results."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "评价指标",
+          "paper_id": "dpr",
+          "text": "Dense Passage Retrieval for open-domain question answering.",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 1,
+            "chunk_id": "dpr:p1:c0",
+            "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+          }
+        },
+        {
+          "dimension": "评价指标",
+          "paper_id": "fid",
+          "text": "FiD leverages passage retrieval with generative models.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 1,
+            "chunk_id": "fid:p1:c0",
+            "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+          }
+        },
+        {
+          "dimension": "评价指标",
+          "paper_id": "rag",
+          "text": "Retrieval-Augmented Generation for knowledge-intensive tasks.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 1,
+            "chunk_id": "rag:p1:c0",
+            "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "主要结论",
+          "paper_id": "dpr",
+          "text": "Dense Passage Retrieval for open-domain question answering.",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 1,
+            "chunk_id": "dpr:p1:c0",
+            "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+          }
+        },
+        {
+          "dimension": "主要结论",
+          "paper_id": "fid",
+          "text": "FiD leverages passage retrieval with generative models.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 1,
+            "chunk_id": "fid:p1:c0",
+            "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+          }
+        },
+        {
+          "dimension": "主要结论",
+          "paper_id": "rag",
+          "text": "Retrieval-Augmented Generation for knowledge-intensive tasks.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 1,
+            "chunk_id": "rag:p1:c0",
+            "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+          }
+        }
+      ],
+      [
+        {
+          "dimension": "局限",
+          "paper_id": "dpr",
+          "text": "Dense Passage Retrieval for open-domain question answering.",
+          "source": {
+            "paper_id": "dpr",
+            "paper_name": "DPR",
+            "page": 1,
+            "chunk_id": "dpr:p1:c0",
+            "snippet": "Dense Passage Retrieval for open-domain question answering. We propose a dual-encoder method and model architecture. The dataset is Natural Questions TriviaQA WebQuestions CuratedTREC. Evaluation metrics include exact match and recall. Results show we outperform BM25. However a limitation is labelle"
+          }
+        },
+        {
+          "dimension": "局限",
+          "paper_id": "fid",
+          "text": "FiD leverages passage retrieval with generative models.",
+          "source": {
+            "paper_id": "fid",
+            "paper_name": "FiD",
+            "page": 1,
+            "chunk_id": "fid:p1:c0",
+            "snippet": "FiD leverages passage retrieval with generative models. We propose a fusion-in-decoder method and architecture. The dataset is Natural Questions and TriviaQA. Evaluation metrics include exact match. Results improve over baselines. However a limitation is computational cost."
+          }
+        },
+        {
+          "dimension": "局限",
+          "paper_id": "rag",
+          "text": "Retrieval-Augmented Generation for knowledge-intensive tasks.",
+          "source": {
+            "paper_id": "rag",
+            "paper_name": "RAG",
+            "page": 1,
+            "chunk_id": "rag:p1:c0",
+            "snippet": "Retrieval-Augmented Generation for knowledge-intensive tasks. We propose a retriever generator method and architecture. The dataset includes TriviaQA and WebQuestions. Evaluation metrics include exact match and F1. Results outperform baselines. However a limitation is index building cost."
+          }
+        }
+      ]
+    ]
+  },
+  "termination_reason": "success",
+  "duration_ms": 0,
+  "error": null
+}

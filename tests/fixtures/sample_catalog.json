@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "papers": [
+    {
+      "paper_id": "dpr",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "authors": ["Vladimir Karpukhin", "Barlas Oguz"],
+      "year": 2020,
+      "venue": "EMNLP 2020",
+      "arxiv_id": "2004.04906",
+      "pdf_path": "papers/pdf/2004.04906.pdf"
+    },
+    {
+      "paper_id": "fid",
+      "title": "Leveraging Passage Retrieval with Generative Models",
+      "authors": ["Gautier Izacard", "Edouard Grave"],
+      "year": 2021,
+      "venue": "EACL 2021",
+      "arxiv_id": "2007.01282",
+      "pdf_path": "papers/pdf/2007.01282.pdf"
+    }
+  ]
+}
